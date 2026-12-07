@@ -1,156 +1,146 @@
 [
  {
-  "id": "W7237076991",
-  "doi": "10.1016/j.nxmate.2026.103947",
-  "title": "Awakening a ‘sleeping’ mineral: Conversion of a redox-inactive triplite to redox-active hausmannite for advanced energy storage",
-  "journal": "Next Materials",
+  "id": "W7244170175",
+  "doi": "10.1016/j.jpowsour.2026.242152",
+  "title": "A strongly coupled Co-BDC/MXene heterostructure for durable energy storage and efficient anion-exchange membrane water electrolysis",
+  "journal": "Journal of Power Sources",
   "year": 2026,
   "cited_by_count": 0,
   "authors": [
-   "Bokome Shaku",
-   "Thapelo P. Mofokeng",
-   "Aderemi Bashiru Haruna",
-   "Manoko  Stephanie Maubane-Nkadimeng",
-   "Neil John Coville",
-   "Roy Forbes"
+   "M. Manikandan",
+   "K. Karthigeyan",
+   "Karthik Kannan",
+   "Chen Yong-Song",
+   "E Manikandan"
   ],
   "type": "article",
-  "tags": [
-   "活性炭 AC",
-   "水热/溶剂热",
-   "杂原子掺杂",
-   "循环稳定性",
-   "非对称器件"
-  ],
-  "core_journal": false,
-  "url": "https://doi.org/10.1016/j.nxmate.2026.103947",
-  "zh_title": "唤醒“沉睡”矿物：将氧化还原不活跃的三重石转化为氧化还原活跃的黑锰矿，以实现先进的能量存储",
-  "classic": false
- },
- {
-  "id": "W7237110966",
-  "doi": "10.1016/j.est.2026.125844",
-  "title": "Nitrogen-doped carbon layer-engineered phenolic-resin-derived carbon microspheres with homojunction characteristics for high-performance supercapacitors",
-  "journal": "Journal of Energy Storage",
-  "year": 2026,
-  "cited_by_count": 0,
-  "authors": [
-   "Ji Cai‐Rang",
-   "Zha‐Xi Wan‐Me",
-   "Cuo Zhuo-Me",
-   "Zhe-Feng",
-   "Ming-Dan Yao",
-   "Yu-Long Xie"
-  ],
-  "type": "article",
-  "tags": [
-   "杂原子掺杂"
-  ],
+  "tags": [],
   "core_journal": true,
-  "url": "https://doi.org/10.1016/j.est.2026.125844",
-  "zh_title": "用于高性能超级电容器的具有同质结特性的氮掺杂碳层工程酚醛树脂衍生碳微球",
+  "url": "https://doi.org/10.1016/j.jpowsour.2026.242152",
+  "zh_title": "强耦合Co-BDC/MXene异质结构，用于持久储能和高效阴离子交换膜水电解",
   "classic": false
  },
  {
-  "id": "W7237132855",
-  "doi": "10.3389/frcrb.2026.2030527",
-  "title": "Banana peel-derived hierarchical porous carbon for high-performance supercapacitors",
-  "journal": "Frontiers in Carbon",
-  "year": 2026,
-  "cited_by_count": 0,
-  "authors": [
-   "B. Nagarjuna Reddy",
-   "B. Prasanna Lakshmi",
-   "B. Rajesh Kumar",
-   "S. Lakshmikantha Reddy",
-   "J. Maheswar Reddy",
-   "P. R. Sekhar Reddy"
-  ],
-  "type": "article",
-  "tags": [
-   "多孔碳",
-   "碳化",
-   "比电容",
-   "循环稳定性"
-  ],
-  "core_journal": false,
-  "url": "https://doi.org/10.3389/frcrb.2026.2030527",
-  "zh_title": "用于高性能超级电容器的香蕉皮衍生的分级多孔碳",
-  "classic": false
- },
- {
-  "id": "W7237082226",
-  "doi": "10.1016/j.diamond.2026.114422",
-  "title": "Precursor-dependent nitrogen doping in bamboo-derived activated carbon enabling ultrahigh surface area for durable supercapacitors",
+  "id": "W7243844121",
+  "doi": "10.1016/j.diamond.2026.114477",
+  "title": "Interfacial synergy in Ti3C2Tx MXene/Mn3(PO4)2 hybrid electrodes for enhanced energy storage from aqueous to high-performance solid-state devices",
   "journal": "Diamond and Related Materials",
   "year": 2026,
   "cited_by_count": 0,
   "authors": [
-   "Hamed Pourzolfaghar",
-   "Chenhui Han",
-   "Zufar Amaanaturraafi",
-   "Yuan-Yao Li"
+   "Ali Asghar",
+   "Jihan Allifi Alshammari",
+   "Yehya M. Megmmi",
+   "Mohammed D. H. Sharahili",
+   "Muneerah Alomar",
+   "Faten Al-Hazmi"
+  ],
+  "type": "article",
+  "tags": [
+   "固态电解质"
+  ],
+  "core_journal": false,
+  "url": "https://doi.org/10.1016/j.diamond.2026.114477",
+  "zh_title": "Ti3C2Tx MXene/Mn3(PO4)2 混合电极中的界面协同作用可增强从水相到高性能固态器件的能量存储",
+  "classic": false
+ },
+ {
+  "id": "W7242570222",
+  "doi": "10.1021/acsaelm.6c01808",
+  "title": "Advances in Smart Fiber-Based Wearable Electronics: Materials, Fabrication Techniques, Functional Mechanisms, and Future Perspectives",
+  "journal": "ACS Applied Electronic Materials",
+  "year": 2026,
+  "cited_by_count": 0,
+  "authors": [
+   "Ahsan Habib"
+  ],
+  "type": "review",
+  "tags": [
+   "碳纳米管 CNT",
+   "石墨烯",
+   "炭黑 CB",
+   "静电纺丝",
+   "可穿戴",
+   "纤维状器件"
+  ],
+  "core_journal": false,
+  "url": "https://doi.org/10.1021/acsaelm.6c01808",
+  "zh_title": "基于智能光纤的可穿戴电子产品的进展：材料、制造技术、功能机制和未来展望",
+  "classic": false
+ },
+ {
+  "id": "W7225655151",
+  "doi": "10.1039/d6ta05686e",
+  "title": "Polyaniline-hybridized quantum-confined 1D lepidocrocite titania for ultra-high-energy supercapacitors",
+  "journal": "Journal of Materials Chemistry A",
+  "year": 2026,
+  "cited_by_count": 0,
+  "authors": [
+   "Sukanya Maity",
+   "Joseph Halim",
+   "Ali Saffar Shamshirgar",
+   "Risha Achaiah Iythichanda",
+   "Per O. Å. Persson",
+   "Michel W. Barsoum"
   ],
   "type": "article",
   "tags": [
    "活性炭 AC",
-   "杂原子掺杂"
+   "循环稳定性",
+   "非对称器件"
   ],
-  "core_journal": false,
-  "url": "https://doi.org/10.1016/j.diamond.2026.114422",
-  "zh_title": "竹源活性炭中前体依赖性氮掺杂可为耐用超级电容器提供超高表面积",
+  "core_journal": true,
+  "url": "https://doi.org/10.1039/d6ta05686e",
+  "zh_title": "用于超高能超级电容器的聚苯胺杂化量子限制一维纤铁矿二氧化钛",
   "classic": false
  },
  {
-  "id": "W7236709244",
-  "doi": "10.1016/j.est.2026.125875",
-  "title": "Sustainable valorization of waste pomelo peel and human hair into N/O/S co-doped porous carbon via sequential pre‑carbonization for high-performance supercapacitors",
+  "id": "W7242496573",
+  "doi": "10.1016/j.est.2026.125612",
+  "title": "Tailoring sulfur-doped tungsten oxide nanoplates based on activated carbon derived from Coca-Cola® waste for a high-performance asymmetric supercapacitor",
   "journal": "Journal of Energy Storage",
   "year": 2026,
   "cited_by_count": 0,
   "authors": [
-   "Hengnuo Li",
-   "Lianfei Xu",
-   "Haoyue Song",
-   "Yang Li",
-   "Guihuan Li",
-   "Fei Sun"
+   "Aya Al-Fadali",
+   "Mina Shawky Adly",
+   "Awad I. Ahmed",
+   "S.A. El-Hakam",
+   "Amr Awad Ibrahim"
   ],
   "type": "article",
   "tags": [
-   "多孔碳",
-   "碳化"
+   "活性炭 AC",
+   "非对称器件"
   ],
   "core_journal": true,
-  "url": "https://doi.org/10.1016/j.est.2026.125875",
-  "zh_title": "通过顺序预碳化将废柚皮和人发可持续增值为 N/O/S 共掺杂多孔碳，用于高性能超级电容器",
+  "url": "https://doi.org/10.1016/j.est.2026.125612",
+  "zh_title": "基于可口可乐®废物中提取的活性炭定制掺硫氧化钨纳米板，用于高性能非对称超级电容器",
   "classic": false
  },
  {
-  "id": "W7236034013",
-  "doi": "10.1007/s42114-026-02039-4",
-  "title": "Polyether-engineering of lignin enables hierarchical porous carbons for high-performance supercapacitors and enhanced holocellulose saccharification",
-  "journal": "Advanced Composites and Hybrid Materials",
+  "id": "W7242384338",
+  "doi": "10.1007/s10853-026-14181-x",
+  "title": "Incorporation of activated carbon in NiCo LDH for high-performance quasi-solid-state symmetrical supercapacitor",
+  "journal": "Journal of Materials Science",
   "year": 2026,
   "cited_by_count": 0,
   "authors": [
-   "Peng Teng",
-   "Guojie Song",
-   "Zhangkang Li",
-   "Yukai Qiao",
-   "Yangjie Zheng",
-   "Na Zhong"
+   "Muzahir Iqbal",
+   "Khulood Mesaad Alotaibi",
+   "Abhijeet Singh",
+   "Imtiaz Ahmed",
+   "Mohd Sadiq",
+   "Kuldeep Kumar"
   ],
   "type": "article",
   "tags": [
-   "多孔碳",
-   "碳化",
-   "比电容",
-   "能量密度"
+   "活性炭 AC",
+   "固态电解质"
   ],
-  "core_journal": true,
-  "url": "https://doi.org/10.1007/s42114-026-02039-4",
-  "zh_title": "木质素的聚醚工程可实现分层多孔碳，用于高性能超级电容器和增强的全纤维素糖化",
+  "core_journal": false,
+  "url": "https://doi.org/10.1007/s10853-026-14181-x",
+  "zh_title": "NiCo LDH中掺入活性炭的高性能准固态对称超级电容器",
   "classic": false
  }
 ]

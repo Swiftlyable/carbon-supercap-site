@@ -5,7 +5,7 @@
   "title": "Electrode materials for supercapacitors: A comprehensive review of advancements and performance",
   "journal": "Journal of Energy Storage",
   "year": 2024,
-  "cited_by_count": 497,
+  "cited_by_count": 510,
   "authors": [
    "Reenu Reenu",
    "Sonia",
@@ -26,16 +26,66 @@
   "title": "Supercapacitors: Overcoming current limitations and charting the course for next-generation energy storage",
   "journal": "Journal of Industrial and Engineering Chemistry",
   "year": 2024,
-  "cited_by_count": 356,
+  "cited_by_count": 363,
   "authors": [
    "Humaira Rashid Khan",
    "Abdul Latif Ahmad"
   ],
-  "type": "article",
+  "type": "review",
   "tags": [],
   "core_journal": false,
   "url": "https://doi.org/10.1016/j.jiec.2024.07.014",
   "zh_title": "超级电容器：克服当前限制并为下一代储能指明方向",
+  "classic": false
+ },
+ {
+  "id": "W4393006954",
+  "doi": "10.1039/d3ra08312h",
+  "title": "Developments in conducting polymer-, metal oxide-, and carbon nanotube-based composite electrode materials for supercapacitors: a review",
+  "journal": "RSC Advances",
+  "year": 2024,
+  "cited_by_count": 344,
+  "authors": [
+   "Aarti Tundwal",
+   "Harish Kumar",
+   "Bibin J. Binoj",
+   "Rahul Sharma",
+   "Gaman Kumar",
+   "Rajni Kumari"
+  ],
+  "type": "review",
+  "tags": [
+   "碳纳米管 CNT",
+   "石墨烯",
+   "MOF 衍生碳",
+   "能量密度",
+   "功率密度"
+  ],
+  "core_journal": false,
+  "url": "https://doi.org/10.1039/d3ra08312h",
+  "zh_title": "用于超级电容器的导电聚合物、金属氧化物和碳纳米管复合电极材料的发展：综述",
+  "classic": false
+ },
+ {
+  "id": "W4409549447",
+  "doi": "10.1016/j.pmatsci.2025.101493",
+  "title": "Exploring recent advances in the versatility and efficiency of carbon materials for next generation supercapacitor applications: A comprehensive review",
+  "journal": "Progress in Materials Science",
+  "year": 2025,
+  "cited_by_count": 160,
+  "authors": [
+   "Sajid Ali Ansari",
+   "Nazish Parveen",
+   "Mohd Zahid Ansari",
+   "Ghayah M. Alsulaim",
+   "Mir Waqas Alam",
+   "Mohd Yusuf Khan"
+  ],
+  "type": "review",
+  "tags": [],
+  "core_journal": true,
+  "url": "https://doi.org/10.1016/j.pmatsci.2025.101493",
+  "zh_title": "探索下一代超级电容器应用碳材料的多功能性和效率的最新进展：全面综述",
   "classic": false
  },
  {
@@ -44,7 +94,7 @@
   "title": "Versatile carbon-based materials from biomass for advanced electrochemical energy storage systems",
   "journal": "eScience",
   "year": 2024,
-  "cited_by_count": 255,
+  "cited_by_count": 256,
   "authors": [
    "Ziyi Zhu",
    "Yongling Men",
@@ -64,34 +114,12 @@
   "classic": false
  },
  {
-  "id": "W4409549447",
-  "doi": "10.1016/j.pmatsci.2025.101493",
-  "title": "Exploring recent advances in the versatility and efficiency of carbon materials for next generation supercapacitor applications: A comprehensive review",
-  "journal": "Progress in Materials Science",
-  "year": 2025,
-  "cited_by_count": 158,
-  "authors": [
-   "Sajid Ali Ansari",
-   "Nazish Parveen",
-   "Mohd Zahid Ansari",
-   "Ghayah M. Alsulaim",
-   "Mir Waqas Alam",
-   "Mohd Yusuf Khan"
-  ],
-  "type": "review",
-  "tags": [],
-  "core_journal": true,
-  "url": "https://doi.org/10.1016/j.pmatsci.2025.101493",
-  "zh_title": "探索下一代超级电容器应用碳材料的多功能性和效率的最新进展：全面综述",
-  "classic": false
- },
- {
   "id": "W4401064899",
   "doi": "10.1016/j.est.2024.113040",
   "title": "Shaping the future of energy: The rise of supercapacitors progress in the last five years",
   "journal": "Journal of Energy Storage",
   "year": 2024,
-  "cited_by_count": 252,
+  "cited_by_count": 255,
   "authors": [
    "Yedluri Anil Kumar",
    "Nipa Roy",
@@ -113,7 +141,7 @@
   "title": "Advanced strategies for enhancing electrochemical performance of NiAl LDH electrodes in supercapacitors",
   "journal": "Coordination Chemistry Reviews",
   "year": 2025,
-  "cited_by_count": 150,
+  "cited_by_count": 154,
   "authors": [
    "Yong Zhang",
    "Shuo Hu",
@@ -122,7 +150,7 @@
    "Yuanyuan Zhang",
    "Rong‐bi Yin"
   ],
-  "type": "article",
+  "type": "review",
   "tags": [],
   "core_journal": false,
   "url": "https://doi.org/10.1016/j.ccr.2025.216497",
@@ -135,7 +163,7 @@
   "title": "Biomass‐Derived Carbon and Their Composites for Supercapacitor Applications: Sources, Functions, and Mechanisms",
   "journal": "EcoEnergy",
   "year": 2025,
-  "cited_by_count": 147,
+  "cited_by_count": 152,
   "authors": [
    "Zhu Xi",
    "Yi Zeng",
@@ -156,40 +184,12 @@
   "classic": false
  },
  {
-  "id": "W4214911243",
-  "doi": "10.1002/adfm.202113082",
-  "title": "Multifunctional Superelastic, Superhydrophilic, and Ultralight Nanocellulose‐Based Composite Carbon Aerogels for Compressive Supercapacitor and Strain Sensor",
-  "journal": "Advanced Functional Materials",
-  "year": 2022,
-  "cited_by_count": 589,
-  "authors": [
-   "Huayu Liu",
-   "Ting Xu",
-   "Chenyang Cai",
-   "Kun Liu",
-   "Wei Liu",
-   "Meng Zhang"
-  ],
-  "type": "article",
-  "tags": [
-   "碳纳米管 CNT",
-   "石墨烯",
-   "氧化石墨烯 GO/rGO",
-   "碳气凝胶",
-   "可穿戴"
-  ],
-  "core_journal": true,
-  "url": "https://doi.org/10.1002/adfm.202113082",
-  "zh_title": "",
-  "classic": false
- },
- {
   "id": "W4399903006",
   "doi": "10.1016/j.cej.2024.153311",
   "title": "Biomass-derived carbon applications in the field of supercapacitors: Progress and prospects",
   "journal": "Chemical Engineering Journal",
   "year": 2024,
-  "cited_by_count": 218,
+  "cited_by_count": 225,
   "authors": [
    "Wenjie Lu",
    "Youxin Si",
