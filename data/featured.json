@@ -5,7 +5,7 @@
   "title": "Electrode materials for supercapacitors: A comprehensive review of advancements and performance",
   "journal": "Journal of Energy Storage",
   "year": 2024,
-  "cited_by_count": 510,
+  "cited_by_count": 509,
   "authors": [
    "Reenu Reenu",
    "Sonia",
@@ -17,7 +17,7 @@
   "tags": [],
   "core_journal": true,
   "url": "https://doi.org/10.1016/j.est.2024.110698",
-  "zh_title": "超级电容器电极材料：进展和性能的全面回顾",
+  "zh_title": "",
   "classic": false
  },
  {
@@ -26,7 +26,7 @@
   "title": "Supercapacitors: Overcoming current limitations and charting the course for next-generation energy storage",
   "journal": "Journal of Industrial and Engineering Chemistry",
   "year": 2024,
-  "cited_by_count": 363,
+  "cited_by_count": 366,
   "authors": [
    "Humaira Rashid Khan",
    "Abdul Latif Ahmad"
@@ -44,7 +44,7 @@
   "title": "Developments in conducting polymer-, metal oxide-, and carbon nanotube-based composite electrode materials for supercapacitors: a review",
   "journal": "RSC Advances",
   "year": 2024,
-  "cited_by_count": 344,
+  "cited_by_count": 345,
   "authors": [
    "Aarti Tundwal",
    "Harish Kumar",
@@ -67,12 +67,34 @@
   "classic": false
  },
  {
+  "id": "W4401064899",
+  "doi": "10.1016/j.est.2024.113040",
+  "title": "Shaping the future of energy: The rise of supercapacitors progress in the last five years",
+  "journal": "Journal of Energy Storage",
+  "year": 2024,
+  "cited_by_count": 259,
+  "authors": [
+   "Yedluri Anil Kumar",
+   "Nipa Roy",
+   "Tholkappiyan Ramachandran",
+   "Mohamed Hussien",
+   "Md. Moniruzzaman",
+   "Sang Woo Joo"
+  ],
+  "type": "review",
+  "tags": [],
+  "core_journal": true,
+  "url": "https://doi.org/10.1016/j.est.2024.113040",
+  "zh_title": "塑造能源的未来：过去五年超级电容器的崛起和进展",
+  "classic": false
+ },
+ {
   "id": "W4409549447",
   "doi": "10.1016/j.pmatsci.2025.101493",
   "title": "Exploring recent advances in the versatility and efficiency of carbon materials for next generation supercapacitor applications: A comprehensive review",
   "journal": "Progress in Materials Science",
   "year": 2025,
-  "cited_by_count": 160,
+  "cited_by_count": 161,
   "authors": [
    "Sajid Ali Ansari",
    "Nazish Parveen",
@@ -94,7 +116,7 @@
   "title": "Versatile carbon-based materials from biomass for advanced electrochemical energy storage systems",
   "journal": "eScience",
   "year": 2024,
-  "cited_by_count": 256,
+  "cited_by_count": 257,
   "authors": [
    "Ziyi Zhu",
    "Yongling Men",
@@ -114,56 +136,12 @@
   "classic": false
  },
  {
-  "id": "W4401064899",
-  "doi": "10.1016/j.est.2024.113040",
-  "title": "Shaping the future of energy: The rise of supercapacitors progress in the last five years",
-  "journal": "Journal of Energy Storage",
-  "year": 2024,
-  "cited_by_count": 255,
-  "authors": [
-   "Yedluri Anil Kumar",
-   "Nipa Roy",
-   "Tholkappiyan Ramachandran",
-   "Mohamed Hussien",
-   "Md. Moniruzzaman",
-   "Sang Woo Joo"
-  ],
-  "type": "review",
-  "tags": [],
-  "core_journal": true,
-  "url": "https://doi.org/10.1016/j.est.2024.113040",
-  "zh_title": "塑造能源的未来：过去五年超级电容器的崛起和进展",
-  "classic": false
- },
- {
-  "id": "W4407290122",
-  "doi": "10.1016/j.ccr.2025.216497",
-  "title": "Advanced strategies for enhancing electrochemical performance of NiAl LDH electrodes in supercapacitors",
-  "journal": "Coordination Chemistry Reviews",
-  "year": 2025,
-  "cited_by_count": 154,
-  "authors": [
-   "Yong Zhang",
-   "Shuo Hu",
-   "Chenzhao Li",
-   "Xin-hua Yan",
-   "Yuanyuan Zhang",
-   "Rong‐bi Yin"
-  ],
-  "type": "review",
-  "tags": [],
-  "core_journal": false,
-  "url": "https://doi.org/10.1016/j.ccr.2025.216497",
-  "zh_title": "增强超级电容器中 NiAl LDH 电极电化学性能的先进策略",
-  "classic": false
- },
- {
   "id": "W4408260458",
   "doi": "10.1002/ece2.70000",
   "title": "Biomass‐Derived Carbon and Their Composites for Supercapacitor Applications: Sources, Functions, and Mechanisms",
   "journal": "EcoEnergy",
   "year": 2025,
-  "cited_by_count": 152,
+  "cited_by_count": 154,
   "authors": [
    "Zhu Xi",
    "Yi Zeng",
@@ -184,12 +162,34 @@
   "classic": false
  },
  {
+  "id": "W4407290122",
+  "doi": "10.1016/j.ccr.2025.216497",
+  "title": "Advanced strategies for enhancing electrochemical performance of NiAl LDH electrodes in supercapacitors",
+  "journal": "Coordination Chemistry Reviews",
+  "year": 2025,
+  "cited_by_count": 152,
+  "authors": [
+   "Yong Zhang",
+   "Shuo Hu",
+   "Chenzhao Li",
+   "Xin-hua Yan",
+   "Yuanyuan Zhang",
+   "Rong‐bi Yin"
+  ],
+  "type": "review",
+  "tags": [],
+  "core_journal": false,
+  "url": "https://doi.org/10.1016/j.ccr.2025.216497",
+  "zh_title": "增强超级电容器中 NiAl LDH 电极电化学性能的先进策略",
+  "classic": false
+ },
+ {
   "id": "W4399903006",
   "doi": "10.1016/j.cej.2024.153311",
   "title": "Biomass-derived carbon applications in the field of supercapacitors: Progress and prospects",
   "journal": "Chemical Engineering Journal",
   "year": 2024,
-  "cited_by_count": 225,
+  "cited_by_count": 223,
   "authors": [
    "Wenjie Lu",
    "Youxin Si",

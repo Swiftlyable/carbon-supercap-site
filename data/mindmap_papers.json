@@ -1,5 +1,5 @@
 {
- "last_updated": "2026-12-07T12:31:40+00:00",
+ "last_updated": "2026-12-14T19:05:07+00:00",
  "papers": {
   "双电层电容 (EDLC)": [
    {
@@ -24,10 +24,10 @@
    },
    {
     "title": "A high-performance supercapacitor-battery hybrid energy storage device based on graphene-enhanced electrode materials with ultrahigh energy density",
-    "zh_title": "基于超高能量密度石墨烯增强电极材料的高性能超级电容器-电池混合储能装置",
+    "zh_title": null,
     "journal": "Energy & Environmental Science",
     "year": 2013,
-    "cited_by_count": 1098,
+    "cited_by_count": 1094,
     "core_journal": true,
     "doi": "10.1039/c3ee40509e",
     "url": "https://doi.org/10.1039/c3ee40509e"
@@ -46,20 +46,20 @@
    },
    {
     "title": "Construction of High-Capacitance 3D CoO@Polypyrrole Nanowire Array Electrode for Aqueous Asymmetric Supercapacitor",
-    "zh_title": "用于水性不对称超级电容器的高电容3D CoO@聚吡咯纳米线阵列电极的构建",
+    "zh_title": null,
     "journal": "Nano Letters",
     "year": 2013,
-    "cited_by_count": 1374,
+    "cited_by_count": 1373,
     "core_journal": true,
     "doi": "10.1021/nl400378j",
     "url": "https://doi.org/10.1021/nl400378j"
    },
    {
     "title": "Design Hierarchical Electrodes with Highly Conductive NiCo 2 S 4 Nanotube Arrays Grown on Carbon Fiber Paper for High-Performance Pseudocapacitors",
-    "zh_title": "设计具有在碳纤维纸上生长的高导电 NiCo 2 S 4 纳米管阵列的分层电极，用于高性能赝电容器",
+    "zh_title": null,
     "journal": "Nano Letters",
     "year": 2014,
-    "cited_by_count": 1125,
+    "cited_by_count": 1126,
     "core_journal": true,
     "doi": "10.1021/nl404199v",
     "url": "https://doi.org/10.1021/nl404199v"
@@ -78,20 +78,20 @@
    },
    {
     "title": "Asymmetric Supercapacitors Based on Graphene/MnO 2 and Activated Carbon Nanofiber Electrodes with High Power and Energy Density",
-    "zh_title": "基于石墨烯/MnO 2 和活性碳纳米纤维电极的高功率和能量密度非对称超级电容器",
+    "zh_title": null,
     "journal": "Advanced Functional Materials",
     "year": 2011,
-    "cited_by_count": 2069,
+    "cited_by_count": 2065,
     "core_journal": true,
     "doi": "10.1002/adfm.201100058",
     "url": "https://doi.org/10.1002/adfm.201100058"
    },
    {
     "title": "A high-performance supercapacitor-battery hybrid energy storage device based on graphene-enhanced electrode materials with ultrahigh energy density",
-    "zh_title": "基于超高能量密度石墨烯增强电极材料的高性能超级电容器-电池混合储能装置",
+    "zh_title": null,
     "journal": "Energy & Environmental Science",
     "year": 2013,
-    "cited_by_count": 1098,
+    "cited_by_count": 1094,
     "core_journal": true,
     "doi": "10.1039/c3ee40509e",
     "url": "https://doi.org/10.1039/c3ee40509e"
@@ -110,20 +110,20 @@
    },
    {
     "title": "Asymmetric Supercapacitors Based on Graphene/MnO 2 and Activated Carbon Nanofiber Electrodes with High Power and Energy Density",
-    "zh_title": "基于石墨烯/MnO 2 和活性碳纳米纤维电极的高功率和能量密度非对称超级电容器",
+    "zh_title": null,
     "journal": "Advanced Functional Materials",
     "year": 2011,
-    "cited_by_count": 2069,
+    "cited_by_count": 2065,
     "core_journal": true,
     "doi": "10.1002/adfm.201100058",
     "url": "https://doi.org/10.1002/adfm.201100058"
    },
    {
     "title": "Capacitive Energy Storage in Nanostructured Carbon–Electrolyte Systems",
-    "zh_title": "纳米结构碳电解质系统中的电容储能",
+    "zh_title": null,
     "journal": "Accounts of Chemical Research",
     "year": 2012,
-    "cited_by_count": 1592,
+    "cited_by_count": 1600,
     "core_journal": true,
     "doi": "10.1021/ar200306b",
     "url": "https://doi.org/10.1021/ar200306b"
@@ -132,10 +132,10 @@
   "1D 碳材料": [
    {
     "title": "Asymmetric Supercapacitors Based on Graphene/MnO 2 and Activated Carbon Nanofiber Electrodes with High Power and Energy Density",
-    "zh_title": "基于石墨烯/MnO 2 和活性碳纳米纤维电极的高功率和能量密度非对称超级电容器",
+    "zh_title": null,
     "journal": "Advanced Functional Materials",
     "year": 2011,
-    "cited_by_count": 2069,
+    "cited_by_count": 2065,
     "core_journal": true,
     "doi": "10.1002/adfm.201100058",
     "url": "https://doi.org/10.1002/adfm.201100058"
@@ -152,10 +152,10 @@
    },
    {
     "title": "Synthesis of Nitrogen-Doped Porous Carbon Nanofibers as an Efficient Electrode Material for Supercapacitors",
-    "zh_title": "氮掺杂多孔碳纳米纤维作为超级电容器高效电极材料的合成",
+    "zh_title": null,
     "journal": "ACS Nano",
     "year": 2012,
-    "cited_by_count": 1761,
+    "cited_by_count": 1764,
     "core_journal": true,
     "doi": "10.1021/nn302147s",
     "url": "https://doi.org/10.1021/nn302147s"
@@ -216,10 +216,10 @@
    },
    {
     "title": "Synthesis of Nitrogen-Doped Porous Carbon Nanofibers as an Efficient Electrode Material for Supercapacitors",
-    "zh_title": "氮掺杂多孔碳纳米纤维作为超级电容器高效电极材料的合成",
+    "zh_title": null,
     "journal": "ACS Nano",
     "year": 2012,
-    "cited_by_count": 1761,
+    "cited_by_count": 1764,
     "core_journal": true,
     "doi": "10.1021/nn302147s",
     "url": "https://doi.org/10.1021/nn302147s"
@@ -228,20 +228,20 @@
   "0D 点接触网络": [
    {
     "title": "MXene-Bonded Activated Carbon as a Flexible Electrode for High-Performance Supercapacitors",
-    "zh_title": "MXene 粘合活性炭作为高性能超级电容器的柔性电极",
+    "zh_title": null,
     "journal": "ACS Energy Letters",
     "year": 2018,
-    "cited_by_count": 547,
+    "cited_by_count": 544,
     "core_journal": true,
     "doi": "10.1021/acsenergylett.8b00718",
     "url": "https://doi.org/10.1021/acsenergylett.8b00718"
    },
    {
     "title": "Nitrogen‐Doped Porous Graphitic Carbon as an Excellent Electrode Material for Advanced Supercapacitors",
-    "zh_title": "氮掺杂多孔石墨碳作为先进超级电容器的优异电极材料",
+    "zh_title": null,
     "journal": "Chemistry - A European Journal",
     "year": 2013,
-    "cited_by_count": 451,
+    "cited_by_count": 448,
     "core_journal": true,
     "doi": "10.1002/chem.201303345",
     "url": "https://doi.org/10.1002/chem.201303345"
@@ -260,10 +260,10 @@
   "1D 线接触网络": [
    {
     "title": "Asymmetric Supercapacitors Based on Graphene/MnO 2 and Activated Carbon Nanofiber Electrodes with High Power and Energy Density",
-    "zh_title": "基于石墨烯/MnO 2 和活性碳纳米纤维电极的高功率和能量密度非对称超级电容器",
+    "zh_title": null,
     "journal": "Advanced Functional Materials",
     "year": 2011,
-    "cited_by_count": 2069,
+    "cited_by_count": 2065,
     "core_journal": true,
     "doi": "10.1002/adfm.201100058",
     "url": "https://doi.org/10.1002/adfm.201100058"
@@ -280,10 +280,10 @@
    },
    {
     "title": "Synthesis of Nitrogen-Doped Porous Carbon Nanofibers as an Efficient Electrode Material for Supercapacitors",
-    "zh_title": "氮掺杂多孔碳纳米纤维作为超级电容器高效电极材料的合成",
+    "zh_title": null,
     "journal": "ACS Nano",
     "year": 2012,
-    "cited_by_count": 1761,
+    "cited_by_count": 1764,
     "core_journal": true,
     "doi": "10.1021/nn302147s",
     "url": "https://doi.org/10.1021/nn302147s"
@@ -334,20 +334,20 @@
    },
    {
     "title": "Flexible Solid-State Supercapacitors Based on Three-Dimensional Graphene Hydrogel Films",
-    "zh_title": "基于三维石墨烯水凝胶薄膜的柔性固态超级电容器",
+    "zh_title": null,
     "journal": "ACS Nano",
     "year": 2013,
-    "cited_by_count": 1175,
+    "cited_by_count": 1177,
     "core_journal": true,
     "doi": "10.1021/nn4000836",
     "url": "https://doi.org/10.1021/nn4000836"
    },
    {
     "title": "One-Step Electrodeposited Nickel Cobalt Sulfide Nanosheet Arrays for High-Performance Asymmetric Supercapacitors",
-    "zh_title": "用于高性能不对称超级电容器的一步电沉积镍钴硫化物纳米片阵列",
+    "zh_title": null,
     "journal": "ACS Nano",
     "year": 2014,
-    "cited_by_count": 770,
+    "cited_by_count": 769,
     "core_journal": true,
     "doi": "10.1021/nn503814y",
     "url": "https://doi.org/10.1021/nn503814y"
@@ -376,10 +376,10 @@
    },
    {
     "title": "3D carbon based nanostructures for advanced supercapacitors",
-    "zh_title": "用于先进超级电容器的 3D 碳基纳米结构",
+    "zh_title": null,
     "journal": "Energy & Environmental Science",
     "year": 2013,
-    "cited_by_count": 1584,
+    "cited_by_count": 1587,
     "core_journal": true,
     "doi": "10.1039/c2ee23284g",
     "url": "https://doi.org/10.1039/c2ee23284g"
@@ -430,20 +430,20 @@
    },
    {
     "title": "Flexible Solid-State Supercapacitors Based on Three-Dimensional Graphene Hydrogel Films",
-    "zh_title": "基于三维石墨烯水凝胶薄膜的柔性固态超级电容器",
+    "zh_title": null,
     "journal": "ACS Nano",
     "year": 2013,
-    "cited_by_count": 1175,
+    "cited_by_count": 1177,
     "core_journal": true,
     "doi": "10.1021/nn4000836",
     "url": "https://doi.org/10.1021/nn4000836"
    },
    {
     "title": "Freestanding Three-Dimensional Graphene/MnO 2 Composite Networks As Ultralight and Flexible Supercapacitor Electrodes",
-    "zh_title": "独立式三维石墨烯/MnO 2 复合网络作为超轻柔性超级电容器电极",
+    "zh_title": null,
     "journal": "ACS Nano",
     "year": 2012,
-    "cited_by_count": 1489,
+    "cited_by_count": 1490,
     "core_journal": true,
     "doi": "10.1021/nn304833s",
     "url": "https://doi.org/10.1021/nn304833s"
@@ -472,7 +472,7 @@
    },
    {
     "title": "Self-Assembled Graphene Hydrogel via a One-Step Hydrothermal Process",
-    "zh_title": "通过一步水热过程自组装石墨烯水凝胶",
+    "zh_title": null,
     "journal": "ACS Nano",
     "year": 2010,
     "cited_by_count": 3430,
@@ -484,7 +484,7 @@
   "CVD 直接生长": [
    {
     "title": "3D Graphene–Cobalt Oxide Electrode for High-Performance Supercapacitor and Enzymeless Glucose Detection",
-    "zh_title": "用于高性能超级电容器和无酶葡萄糖检测的 3D 石墨烯-氧化钴电极",
+    "zh_title": null,
     "journal": "ACS Nano",
     "year": 2012,
     "cited_by_count": 1650,
@@ -494,20 +494,20 @@
    },
    {
     "title": "Preparation of Novel 3D Graphene Networks for Supercapacitor Applications",
-    "zh_title": "用于超级电容器应用的新型 3D 石墨烯网络的制备",
+    "zh_title": null,
     "journal": "Small",
     "year": 2011,
-    "cited_by_count": 1121,
+    "cited_by_count": 1124,
     "core_journal": true,
     "doi": "10.1002/smll.201100990",
     "url": "https://doi.org/10.1002/smll.201100990"
    },
    {
     "title": "Laser-Induced Graphene",
-    "zh_title": "激光诱导石墨烯",
+    "zh_title": null,
     "journal": "Accounts of Chemical Research",
     "year": 2018,
-    "cited_by_count": 847,
+    "cited_by_count": 850,
     "core_journal": true,
     "doi": "10.1021/acs.accounts.8b00084",
     "url": "https://doi.org/10.1021/acs.accounts.8b00084"
@@ -516,30 +516,30 @@
   "模板法": [
    {
     "title": "Capacitive Energy Storage in Nanostructured Carbon–Electrolyte Systems",
-    "zh_title": "纳米结构碳电解质系统中的电容储能",
+    "zh_title": null,
     "journal": "Accounts of Chemical Research",
     "year": 2012,
-    "cited_by_count": 1592,
+    "cited_by_count": 1600,
     "core_journal": true,
     "doi": "10.1021/ar200306b",
     "url": "https://doi.org/10.1021/ar200306b"
    },
    {
     "title": "Preparation of Novel 3D Graphene Networks for Supercapacitor Applications",
-    "zh_title": "用于超级电容器应用的新型 3D 石墨烯网络的制备",
+    "zh_title": null,
     "journal": "Small",
     "year": 2011,
-    "cited_by_count": 1121,
+    "cited_by_count": 1124,
     "core_journal": true,
     "doi": "10.1002/smll.201100990",
     "url": "https://doi.org/10.1002/smll.201100990"
    },
    {
     "title": "Biomass-Derived Sponge-like Carbonaceous Hydrogels and Aerogels for Supercapacitors",
-    "zh_title": "用于超级电容器的生物质海绵状碳质水凝胶和气凝胶",
+    "zh_title": null,
     "journal": "ACS Nano",
     "year": 2013,
-    "cited_by_count": 651,
+    "cited_by_count": 652,
     "core_journal": true,
     "doi": "10.1021/nn400566d",
     "url": "https://doi.org/10.1021/nn400566d"
@@ -548,7 +548,7 @@
   "自组装": [
    {
     "title": "Self-Assembled Graphene Hydrogel via a One-Step Hydrothermal Process",
-    "zh_title": "通过一步水热过程自组装石墨烯水凝胶",
+    "zh_title": null,
     "journal": "ACS Nano",
     "year": 2010,
     "cited_by_count": 3430,
@@ -558,17 +558,17 @@
    },
    {
     "title": "Liquid-Mediated Dense Integration of Graphene Materials for Compact Capacitive Energy Storage",
-    "zh_title": "用于紧凑电容储能的液体介导的石墨烯材料密集集成",
+    "zh_title": null,
     "journal": "Science",
     "year": 2013,
-    "cited_by_count": 1901,
+    "cited_by_count": 1898,
     "core_journal": true,
     "doi": "10.1126/science.1239089",
     "url": "https://doi.org/10.1126/science.1239089"
    },
    {
     "title": "3D Graphene–Cobalt Oxide Electrode for High-Performance Supercapacitor and Enzymeless Glucose Detection",
-    "zh_title": "用于高性能超级电容器和无酶葡萄糖检测的 3D 石墨烯-氧化钴电极",
+    "zh_title": null,
     "journal": "ACS Nano",
     "year": 2012,
     "cited_by_count": 1650,
@@ -580,10 +580,10 @@
   "静电纺丝": [
    {
     "title": "Electrospun MXene/carbon nanofibers as supercapacitor electrodes",
-    "zh_title": "静电纺MXene/碳纳米纤维作为超级电容器电极",
+    "zh_title": null,
     "journal": "Journal of Materials Chemistry A",
     "year": 2019,
-    "cited_by_count": 687,
+    "cited_by_count": 685,
     "core_journal": true,
     "doi": "10.1039/c8ta09810g",
     "url": "https://doi.org/10.1039/c8ta09810g"
@@ -593,7 +593,7 @@
     "zh_title": "基于高纯度电纺聚苯胺和聚苯胺-碳纳米管纳米纤维的超级电容器电极",
     "journal": "ACS Applied Materials & Interfaces",
     "year": 2016,
-    "cited_by_count": 308,
+    "cited_by_count": 310,
     "core_journal": true,
     "doi": "10.1021/acsami.6b03463",
     "url": "https://doi.org/10.1021/acsami.6b03463"
@@ -615,7 +615,7 @@
     "zh_title": "电池增材制造",
     "journal": "Advanced Functional Materials",
     "year": 2019,
-    "cited_by_count": 321,
+    "cited_by_count": 322,
     "core_journal": true,
     "doi": "10.1002/adfm.201906244",
     "url": "https://doi.org/10.1002/adfm.201906244"
@@ -635,7 +635,7 @@
     "zh_title": "打印用于低温超级电容器的多孔碳气凝胶",
     "journal": "Nano Letters",
     "year": 2021,
-    "cited_by_count": 176,
+    "cited_by_count": 175,
     "core_journal": true,
     "doi": "10.1021/acs.nanolett.0c04780",
     "url": "https://doi.org/10.1021/acs.nanolett.0c04780"
@@ -644,20 +644,20 @@
   "焊接/交联": [
    {
     "title": "In situ self-assembly of mild chemical reduction graphene for three-dimensional architectures",
-    "zh_title": "用于三维结构的温和化学还原石墨烯的原位自组装",
+    "zh_title": null,
     "journal": "Nanoscale",
     "year": 2011,
-    "cited_by_count": 760,
+    "cited_by_count": 759,
     "core_journal": true,
     "doi": "10.1039/c1nr10355e",
     "url": "https://doi.org/10.1039/c1nr10355e"
    },
    {
     "title": "Self-Assembled Three-Dimensional Graphene Macrostructures: Synthesis and Applications in Supercapacitors",
-    "zh_title": "自组装三维石墨烯宏观结构：合成及其在超级电容器中的应用",
+    "zh_title": null,
     "journal": "Accounts of Chemical Research",
     "year": 2015,
-    "cited_by_count": 517,
+    "cited_by_count": 518,
     "core_journal": true,
     "doi": "10.1021/acs.accounts.5b00117",
     "url": "https://doi.org/10.1021/acs.accounts.5b00117"
@@ -686,17 +686,17 @@
    },
    {
     "title": "Synthesis of Nitrogen-Doped Porous Carbon Nanofibers as an Efficient Electrode Material for Supercapacitors",
-    "zh_title": "氮掺杂多孔碳纳米纤维作为超级电容器高效电极材料的合成",
+    "zh_title": null,
     "journal": "ACS Nano",
     "year": 2012,
-    "cited_by_count": 1761,
+    "cited_by_count": 1764,
     "core_journal": true,
     "doi": "10.1021/nn302147s",
     "url": "https://doi.org/10.1021/nn302147s"
    },
    {
     "title": "Hierarchical Porous Nitrogen-Doped Carbon Nanosheets Derived from Silk for Ultrahigh-Capacity Battery Anodes and Supercapacitors",
-    "zh_title": "用于超高容量电池阳极和超级电容器的源自丝的分层多孔氮掺杂碳纳米片",
+    "zh_title": null,
     "journal": "ACS Nano",
     "year": 2015,
     "cited_by_count": 1556,
@@ -718,7 +718,7 @@
    },
    {
     "title": "Self-Assembled Graphene Hydrogel via a One-Step Hydrothermal Process",
-    "zh_title": "通过一步水热过程自组装石墨烯水凝胶",
+    "zh_title": null,
     "journal": "ACS Nano",
     "year": 2010,
     "cited_by_count": 3430,
@@ -728,10 +728,10 @@
    },
    {
     "title": "Asymmetric Supercapacitors Based on Graphene/MnO 2 and Activated Carbon Nanofiber Electrodes with High Power and Energy Density",
-    "zh_title": "基于石墨烯/MnO 2 和活性碳纳米纤维电极的高功率和能量密度非对称超级电容器",
+    "zh_title": null,
     "journal": "Advanced Functional Materials",
     "year": 2011,
-    "cited_by_count": 2069,
+    "cited_by_count": 2065,
     "core_journal": true,
     "doi": "10.1002/adfm.201100058",
     "url": "https://doi.org/10.1002/adfm.201100058"
@@ -740,30 +740,30 @@
   "倍率性能": [
    {
     "title": "Asymmetric Supercapacitors Based on Graphene/MnO 2 and Activated Carbon Nanofiber Electrodes with High Power and Energy Density",
-    "zh_title": "基于石墨烯/MnO 2 和活性碳纳米纤维电极的高功率和能量密度非对称超级电容器",
+    "zh_title": null,
     "journal": "Advanced Functional Materials",
     "year": 2011,
-    "cited_by_count": 2069,
+    "cited_by_count": 2065,
     "core_journal": true,
     "doi": "10.1002/adfm.201100058",
     "url": "https://doi.org/10.1002/adfm.201100058"
    },
    {
     "title": "Flexible MXene/Graphene Films for Ultrafast Supercapacitors with Outstanding Volumetric Capacitance",
-    "zh_title": "用于具有出色体积电容的超快超级电容器的柔性 MXene/石墨烯薄膜",
+    "zh_title": null,
     "journal": "Advanced Functional Materials",
     "year": 2017,
-    "cited_by_count": 1902,
+    "cited_by_count": 1903,
     "core_journal": true,
     "doi": "10.1002/adfm.201701264",
     "url": "https://doi.org/10.1002/adfm.201701264"
    },
    {
     "title": "Flexible MXene/Carbon Nanotube Composite Paper with High Volumetric Capacitance",
-    "zh_title": "具有高体积电容的柔性 MXene/碳纳米管复合纸",
+    "zh_title": null,
     "journal": "Advanced Materials",
     "year": 2014,
-    "cited_by_count": 1465,
+    "cited_by_count": 1457,
     "core_journal": true,
     "doi": "10.1002/adma.201404140",
     "url": "https://doi.org/10.1002/adma.201404140"
@@ -772,27 +772,27 @@
   "循环稳定性": [
    {
     "title": "Flexible MXene/Graphene Films for Ultrafast Supercapacitors with Outstanding Volumetric Capacitance",
-    "zh_title": "用于具有出色体积电容的超快超级电容器的柔性 MXene/石墨烯薄膜",
+    "zh_title": null,
     "journal": "Advanced Functional Materials",
     "year": 2017,
-    "cited_by_count": 1902,
+    "cited_by_count": 1903,
     "core_journal": true,
     "doi": "10.1002/adfm.201701264",
     "url": "https://doi.org/10.1002/adfm.201701264"
    },
    {
     "title": "Synthesis of Nitrogen-Doped Porous Carbon Nanofibers as an Efficient Electrode Material for Supercapacitors",
-    "zh_title": "氮掺杂多孔碳纳米纤维作为超级电容器高效电极材料的合成",
+    "zh_title": null,
     "journal": "ACS Nano",
     "year": 2012,
-    "cited_by_count": 1761,
+    "cited_by_count": 1764,
     "core_journal": true,
     "doi": "10.1021/nn302147s",
     "url": "https://doi.org/10.1021/nn302147s"
    },
    {
     "title": "3D Graphene–Cobalt Oxide Electrode for High-Performance Supercapacitor and Enzymeless Glucose Detection",
-    "zh_title": "用于高性能超级电容器和无酶葡萄糖检测的 3D 石墨烯-氧化钴电极",
+    "zh_title": null,
     "journal": "ACS Nano",
     "year": 2012,
     "cited_by_count": 1650,
@@ -846,20 +846,20 @@
    },
    {
     "title": "Freestanding Three-Dimensional Graphene/MnO 2 Composite Networks As Ultralight and Flexible Supercapacitor Electrodes",
-    "zh_title": "独立式三维石墨烯/MnO 2 复合网络作为超轻柔性超级电容器电极",
+    "zh_title": null,
     "journal": "ACS Nano",
     "year": 2012,
-    "cited_by_count": 1489,
+    "cited_by_count": 1490,
     "core_journal": true,
     "doi": "10.1021/nn304833s",
     "url": "https://doi.org/10.1021/nn304833s"
    },
    {
     "title": "A High Energy Density Asymmetric Supercapacitor from Nano‐architectured Ni(OH) 2 /Carbon Nanotube Electrodes",
-    "zh_title": "纳米结构 Ni(OH) 2 /碳纳米管电极的高能量密度不对称超级电容器",
+    "zh_title": null,
     "journal": "Advanced Functional Materials",
     "year": 2012,
-    "cited_by_count": 899,
+    "cited_by_count": 898,
     "core_journal": true,
     "doi": "10.1002/adfm.201102796",
     "url": "https://doi.org/10.1002/adfm.201102796"
@@ -888,10 +888,10 @@
    },
    {
     "title": "Flexible MXene/Graphene Films for Ultrafast Supercapacitors with Outstanding Volumetric Capacitance",
-    "zh_title": "用于具有出色体积电容的超快超级电容器的柔性 MXene/石墨烯薄膜",
+    "zh_title": null,
     "journal": "Advanced Functional Materials",
     "year": 2017,
-    "cited_by_count": 1902,
+    "cited_by_count": 1903,
     "core_journal": true,
     "doi": "10.1002/adfm.201701264",
     "url": "https://doi.org/10.1002/adfm.201701264"
@@ -900,7 +900,7 @@
   "微型超级电容器": [
    {
     "title": "Direct laser writing of micro-supercapacitors on hydrated graphite oxide films",
-    "zh_title": "在水合氧化石墨薄膜上直接激光写入微型超级电容器",
+    "zh_title": null,
     "journal": "Nature Nanotechnology",
     "year": 2011,
     "cited_by_count": 1558,
@@ -910,7 +910,7 @@
    },
    {
     "title": "Monolithic Carbide-Derived Carbon Films for Micro-Supercapacitors",
-    "zh_title": "用于微型超级电容器的单片碳化物衍生碳膜",
+    "zh_title": null,
     "journal": "Science",
     "year": 2010,
     "cited_by_count": 1412,
@@ -920,10 +920,10 @@
    },
    {
     "title": "3D Printing of Additive-Free 2D Ti3C2Tx (MXene) Ink for Fabrication of Micro-Supercapacitors with Ultra-High Energy Densities",
-    "zh_title": "用于制造超高能量密度微型超级电容器的无添加剂 2D Ti3C2TX (MXene) 墨水 3D 打印",
+    "zh_title": null,
     "journal": "ACS Nano",
     "year": 2019,
-    "cited_by_count": 467,
+    "cited_by_count": 465,
     "core_journal": true,
     "doi": "10.1021/acsnano.9b07325",
     "url": "https://doi.org/10.1021/acsnano.9b07325"
@@ -935,7 +935,7 @@
     "zh_title": "基于碳气凝胶改性高性能碳纤维布的多功能结构超级电容器复合材料",
     "journal": "ACS Applied Materials & Interfaces",
     "year": 2013,
-    "cited_by_count": 315,
+    "cited_by_count": 317,
     "core_journal": true,
     "doi": "10.1021/am400947j",
     "url": "https://doi.org/10.1021/am400947j"
@@ -1028,17 +1028,17 @@
   "高熵/多元掺杂碳": [
    {
     "title": "Synthesis of Nitrogen-Doped Porous Carbon Nanofibers as an Efficient Electrode Material for Supercapacitors",
-    "zh_title": "氮掺杂多孔碳纳米纤维作为超级电容器高效电极材料的合成",
+    "zh_title": null,
     "journal": "ACS Nano",
     "year": 2012,
-    "cited_by_count": 1761,
+    "cited_by_count": 1764,
     "core_journal": true,
     "doi": "10.1021/nn302147s",
     "url": "https://doi.org/10.1021/nn302147s"
    },
    {
     "title": "Hierarchical Porous Nitrogen-Doped Carbon Nanosheets Derived from Silk for Ultrahigh-Capacity Battery Anodes and Supercapacitors",
-    "zh_title": "用于超高容量电池阳极和超级电容器的源自丝的分层多孔氮掺杂碳纳米片",
+    "zh_title": null,
     "journal": "ACS Nano",
     "year": 2015,
     "cited_by_count": 1556,
@@ -1048,7 +1048,7 @@
    },
    {
     "title": "Nitrogen and sulfur co-doped porous carbon nanosheets derived from willow catkin for supercapacitors",
-    "zh_title": "用于超级电容器的由柳絮衍生的氮和硫共掺杂多孔碳纳米片",
+    "zh_title": null,
     "journal": "Nano Energy",
     "year": 2015,
     "cited_by_count": 1250,
@@ -1060,7 +1060,7 @@
   "器件构型创新": [
    {
     "title": "A review of fabrication and applications of carbon nanotube film-based flexible electronics",
-    "zh_title": "碳纳米管薄膜柔性电子器件的制备及应用综述",
+    "zh_title": null,
     "journal": "Nanoscale",
     "year": 2013,
     "cited_by_count": 1295,
@@ -1070,20 +1070,20 @@
    },
    {
     "title": "Transparent, Flexible, and Conductive 2D Titanium Carbide (MXene) Films with High Volumetric Capacitance",
-    "zh_title": "具有高体积电容的透明、柔性、导电二维碳化钛 (MXene) 薄膜",
+    "zh_title": null,
     "journal": "Advanced Materials",
     "year": 2017,
-    "cited_by_count": 1230,
+    "cited_by_count": 1228,
     "core_journal": true,
     "doi": "10.1002/adma.201702678",
     "url": "https://doi.org/10.1002/adma.201702678"
    },
    {
     "title": "Stretchable All‐Gel‐State Fiber‐Shaped Supercapacitors Enabled by Macromolecularly Interconnected 3D Graphene/Nanostructured Conductive Polymer Hydrogels",
-    "zh_title": "由大分子互连的3D石墨烯/纳米结构导电聚合物水凝胶实现的可拉伸全凝胶态纤维状超级电容器",
+    "zh_title": null,
     "journal": "Advanced Materials",
     "year": 2018,
-    "cited_by_count": 580,
+    "cited_by_count": 581,
     "core_journal": true,
     "doi": "10.1002/adma.201800124",
     "url": "https://doi.org/10.1002/adma.201800124"
@@ -1092,30 +1092,30 @@
   "极端环境适用": [
    {
     "title": "Laser-Induced Graphene",
-    "zh_title": "激光诱导石墨烯",
+    "zh_title": null,
     "journal": "Accounts of Chemical Research",
     "year": 2018,
-    "cited_by_count": 847,
+    "cited_by_count": 850,
     "core_journal": true,
     "doi": "10.1021/acs.accounts.8b00084",
     "url": "https://doi.org/10.1021/acs.accounts.8b00084"
    },
    {
     "title": "Functionalized Graphene Hydrogel‐Based High‐Performance Supercapacitors",
-    "zh_title": "基于功能化石墨烯水凝胶的高性能超级电容器",
+    "zh_title": null,
     "journal": "Advanced Materials",
     "year": 2013,
-    "cited_by_count": 660,
+    "cited_by_count": 661,
     "core_journal": true,
     "doi": "10.1002/adma.201301928",
     "url": "https://doi.org/10.1002/adma.201301928"
    },
    {
     "title": "Nitrogen‐Doped Porous Graphitic Carbon as an Excellent Electrode Material for Advanced Supercapacitors",
-    "zh_title": "氮掺杂多孔石墨碳作为先进超级电容器的优异电极材料",
+    "zh_title": null,
     "journal": "Chemistry - A European Journal",
     "year": 2013,
-    "cited_by_count": 451,
+    "cited_by_count": 448,
     "core_journal": true,
     "doi": "10.1002/chem.201303345",
     "url": "https://doi.org/10.1002/chem.201303345"

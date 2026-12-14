@@ -1,146 +1,144 @@
 [
  {
-  "id": "W7244170175",
-  "doi": "10.1016/j.jpowsour.2026.242152",
-  "title": "A strongly coupled Co-BDC/MXene heterostructure for durable energy storage and efficient anion-exchange membrane water electrolysis",
-  "journal": "Journal of Power Sources",
-  "year": 2026,
+  "id": "W7236623241",
+  "doi": "10.1039/d6na00811a",
+  "title": "Metal–organic framework-derived nickel oxide anchored on beetroot biomass carbon for high-performance water-in-salt supercapacitors",
+  "journal": "Nanoscale Advances",
+  "year": 2027,
   "cited_by_count": 0,
   "authors": [
-   "M. Manikandan",
-   "K. Karthigeyan",
-   "Karthik Kannan",
-   "Chen Yong-Song",
-   "E Manikandan"
-  ],
-  "type": "article",
-  "tags": [],
-  "core_journal": true,
-  "url": "https://doi.org/10.1016/j.jpowsour.2026.242152",
-  "zh_title": "强耦合Co-BDC/MXene异质结构，用于持久储能和高效阴离子交换膜水电解",
-  "classic": false
- },
- {
-  "id": "W7243844121",
-  "doi": "10.1016/j.diamond.2026.114477",
-  "title": "Interfacial synergy in Ti3C2Tx MXene/Mn3(PO4)2 hybrid electrodes for enhanced energy storage from aqueous to high-performance solid-state devices",
-  "journal": "Diamond and Related Materials",
-  "year": 2026,
-  "cited_by_count": 0,
-  "authors": [
-   "Ali Asghar",
-   "Jihan Allifi Alshammari",
-   "Yehya M. Megmmi",
-   "Mohammed D. H. Sharahili",
-   "Muneerah Alomar",
-   "Faten Al-Hazmi"
-  ],
-  "type": "article",
-  "tags": [
-   "固态电解质"
-  ],
-  "core_journal": false,
-  "url": "https://doi.org/10.1016/j.diamond.2026.114477",
-  "zh_title": "Ti3C2Tx MXene/Mn3(PO4)2 混合电极中的界面协同作用可增强从水相到高性能固态器件的能量存储",
-  "classic": false
- },
- {
-  "id": "W7242570222",
-  "doi": "10.1021/acsaelm.6c01808",
-  "title": "Advances in Smart Fiber-Based Wearable Electronics: Materials, Fabrication Techniques, Functional Mechanisms, and Future Perspectives",
-  "journal": "ACS Applied Electronic Materials",
-  "year": 2026,
-  "cited_by_count": 0,
-  "authors": [
-   "Ahsan Habib"
-  ],
-  "type": "review",
-  "tags": [
-   "碳纳米管 CNT",
-   "石墨烯",
-   "炭黑 CB",
-   "静电纺丝",
-   "可穿戴",
-   "纤维状器件"
-  ],
-  "core_journal": false,
-  "url": "https://doi.org/10.1021/acsaelm.6c01808",
-  "zh_title": "基于智能光纤的可穿戴电子产品的进展：材料、制造技术、功能机制和未来展望",
-  "classic": false
- },
- {
-  "id": "W7225655151",
-  "doi": "10.1039/d6ta05686e",
-  "title": "Polyaniline-hybridized quantum-confined 1D lepidocrocite titania for ultra-high-energy supercapacitors",
-  "journal": "Journal of Materials Chemistry A",
-  "year": 2026,
-  "cited_by_count": 0,
-  "authors": [
-   "Sukanya Maity",
-   "Joseph Halim",
-   "Ali Saffar Shamshirgar",
-   "Risha Achaiah Iythichanda",
-   "Per O. Å. Persson",
-   "Michel W. Barsoum"
+   "Ashwinder Kaur",
+   "Prashant Dubey",
+   "Mansi",
+   "Vishal Shrivastav",
+   "Isha Mudahar",
+   "Sunita Mishra"
   ],
   "type": "article",
   "tags": [
    "活性炭 AC",
+   "生物质碳",
+   "能量密度"
+  ],
+  "core_journal": true,
+  "url": "https://doi.org/10.1039/d6na00811a",
+  "zh_title": "金属有机骨架衍生的氧化镍锚定在甜菜根生物质碳上，用于高性能盐包水超级电容器",
+  "classic": false
+ },
+ {
+  "id": "W7250216909",
+  "doi": "10.1039/d6se01072e",
+  "title": "Boron- and iron-modified, direct hydrazine-reduced biocarbon derived from industrial tea waste for supercapacitor energy storage",
+  "journal": "Sustainable Energy & Fuels",
+  "year": 2027,
+  "cited_by_count": 0,
+  "authors": [
+   "Ahmet Güngör",
+   "Gökçen Akgül",
+   "Emre Erdem"
+  ],
+  "type": "article",
+  "tags": [
+   "生物质碳"
+  ],
+  "core_journal": false,
+  "url": "https://doi.org/10.1039/d6se01072e",
+  "zh_title": "源自工业茶叶废料的硼和铁改性、直接肼还原生物碳，用于超级电容器储能",
+  "classic": false
+ },
+ {
+  "id": "W7242205121",
+  "doi": "10.1039/d6nj04211b",
+  "title": "A study on supercapacitor electrode materials based on N- and P-doped porous carbon and La-doped CoMoS 4 @CoMoS 4",
+  "journal": "New Journal of Chemistry",
+  "year": 2027,
+  "cited_by_count": 0,
+  "authors": [
+   "JinZhong Ji",
+   "Yehua Tang"
+  ],
+  "type": "article",
+  "tags": [
+   "多孔碳",
+   "非对称器件"
+  ],
+  "core_journal": false,
+  "url": "https://doi.org/10.1039/d6nj04211b",
+  "zh_title": "基于N、P掺杂多孔碳和La掺杂CoMoS 4 @CoMoS 4的超级电容器电极材料研究",
+  "classic": false
+ },
+ {
+  "id": "W7250389801",
+  "doi": "10.1021/acsaem.6c03007",
+  "title": "In Situ Growth of Three Dimensional Hierarchical S-Doped Ni/MnO@Carbon Dots Nanosheet Flowers for High-Performance Supercapacitors",
+  "journal": "ACS Applied Energy Materials",
+  "year": 2026,
+  "cited_by_count": 0,
+  "authors": [
+   "Xiujuan Tan",
+   "Hua Yang",
+   "Dong Fang",
+   "Yang Hu"
+  ],
+  "type": "article",
+  "tags": [
+   "碳点",
+   "水热/溶剂热",
+   "杂原子掺杂",
+   "比电容",
+   "能量密度",
+   "功率密度",
+   "倍率性能",
    "循环稳定性",
    "非对称器件"
   ],
   "core_journal": true,
-  "url": "https://doi.org/10.1039/d6ta05686e",
-  "zh_title": "用于超高能超级电容器的聚苯胺杂化量子限制一维纤铁矿二氧化钛",
+  "url": "https://doi.org/10.1021/acsaem.6c03007",
+  "zh_title": "用于高性能超级电容器的三维分层S掺杂Ni/MnO@碳点纳米片花的原位生长",
   "classic": false
  },
  {
-  "id": "W7242496573",
-  "doi": "10.1016/j.est.2026.125612",
-  "title": "Tailoring sulfur-doped tungsten oxide nanoplates based on activated carbon derived from Coca-Cola® waste for a high-performance asymmetric supercapacitor",
-  "journal": "Journal of Energy Storage",
+  "id": "W7250342668",
+  "doi": "10.1021/acsaenm.6c01532",
+  "title": "Generation-Dependent Imidazole Dendrimer Functionalization of Carbon Nanotubes for Supercapacitor Electrodes",
+  "journal": "ACS Applied Engineering Materials",
   "year": 2026,
   "cited_by_count": 0,
   "authors": [
-   "Aya Al-Fadali",
-   "Mina Shawky Adly",
-   "Awad I. Ahmed",
-   "S.A. El-Hakam",
-   "Amr Awad Ibrahim"
+   "Kaviya Sri Mani",
+   "Eagambaram Murugan"
   ],
   "type": "article",
   "tags": [
-   "活性炭 AC",
-   "非对称器件"
-  ],
-  "core_journal": true,
-  "url": "https://doi.org/10.1016/j.est.2026.125612",
-  "zh_title": "基于可口可乐®废物中提取的活性炭定制掺硫氧化钨纳米板，用于高性能非对称超级电容器",
-  "classic": false
- },
- {
-  "id": "W7242384338",
-  "doi": "10.1007/s10853-026-14181-x",
-  "title": "Incorporation of activated carbon in NiCo LDH for high-performance quasi-solid-state symmetrical supercapacitor",
-  "journal": "Journal of Materials Science",
-  "year": 2026,
-  "cited_by_count": 0,
-  "authors": [
-   "Muzahir Iqbal",
-   "Khulood Mesaad Alotaibi",
-   "Abhijeet Singh",
-   "Imtiaz Ahmed",
-   "Mohd Sadiq",
-   "Kuldeep Kumar"
-  ],
-  "type": "article",
-  "tags": [
-   "活性炭 AC",
-   "固态电解质"
+   "碳纳米管 CNT"
   ],
   "core_journal": false,
-  "url": "https://doi.org/10.1007/s10853-026-14181-x",
-  "zh_title": "NiCo LDH中掺入活性炭的高性能准固态对称超级电容器",
+  "url": "https://doi.org/10.1021/acsaenm.6c01532",
+  "zh_title": "用于超级电容器电极的碳纳米管的世代依赖性咪唑树枝状聚合物功能化",
+  "classic": false
+ },
+ {
+  "id": "W7172421148",
+  "doi": "10.1016/j.jpowsour.2026.242102",
+  "title": "Hollow ZnS/SnS2 heterostructures encapsulated in N, S co-doped carbon nanofibers for high-performance supercapacitors and sodium-ion batteries",
+  "journal": "Journal of Power Sources",
+  "year": 2026,
+  "cited_by_count": 0,
+  "authors": [
+   "Zhihua Leng",
+   "Siqi Guo",
+   "Zhen Yuan",
+   "Yingying Huang",
+   "Jinlin Lu",
+   "Shuo Bao"
+  ],
+  "type": "article",
+  "tags": [
+   "碳纤维/织物"
+  ],
+  "core_journal": true,
+  "url": "https://doi.org/10.1016/j.jpowsour.2026.242102",
+  "zh_title": "N、S共掺杂碳纳米纤维封装的空心ZnS/SnS2异质结构用于高性能超级电容器和钠离子电池",
   "classic": false
  }
 ]
