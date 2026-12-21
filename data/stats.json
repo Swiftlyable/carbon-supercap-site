@@ -1,20 +1,20 @@
 {
- "last_updated": "2026-12-14T19:05:07+00:00",
+ "last_updated": "2026-12-21T10:05:25+00:00",
  "totals": {
-  "papers": 1988,
-  "reviews": 166,
-  "oa": 526,
-  "core_journal": 1134,
-  "tagged": 1740,
+  "papers": 2021,
+  "reviews": 169,
+  "oa": 534,
+  "core_journal": 1156,
+  "tagged": 1766,
   "classics": 24,
-  "cited_total": 315206,
+  "cited_total": 316349,
   "cited_max": 16239,
-  "cited_avg": 253.2,
+  "cited_avg": 252.5,
   "year_min": 1997,
   "year_max": 2027,
-  "n_authors": 8034,
-  "n_institutions": 1441,
-  "core_journals_n": 74
+  "n_authors": 8159,
+  "n_institutions": 1464,
+  "core_journals_n": 75
  },
  "by_year": [
   {
@@ -75,7 +75,7 @@
   },
   {
    "year": 2020,
-   "count": 64
+   "count": 65
   },
   {
    "year": 2021,
@@ -99,11 +99,11 @@
   },
   {
    "year": 2026,
-   "count": 920
+   "count": 949
   },
   {
    "year": 2027,
-   "count": 3
+   "count": 6
   }
  ],
  "by_year_type": [
@@ -180,7 +180,7 @@
   {
    "year": 2020,
    "article": 54,
-   "review": 10
+   "review": 11
   },
   {
    "year": 2021,
@@ -209,29 +209,29 @@
   },
   {
    "year": 2026,
-   "article": 849,
-   "review": 71
+   "article": 876,
+   "review": 73
   },
   {
    "year": 2027,
-   "article": 3,
+   "article": 6,
    "review": 0
   }
  ],
  "journals": [
   {
    "name": "Journal of Energy Storage",
-   "count": 161,
+   "count": 168,
    "core": true
   },
   {
    "name": "Journal of Power Sources",
-   "count": 110,
+   "count": 112,
    "core": true
   },
   {
    "name": "Chemical Engineering Journal",
-   "count": 103,
+   "count": 105,
    "core": true
   },
   {
@@ -251,7 +251,7 @@
   },
   {
    "name": "Carbon",
-   "count": 54,
+   "count": 55,
    "core": true
   },
   {
@@ -260,18 +260,18 @@
    "core": true
   },
   {
+   "name": "Journal of Alloys and Compounds",
+   "count": 44,
+   "core": false
+  },
+  {
    "name": "Journal of Materials Chemistry A",
    "count": 43,
    "core": true
   },
   {
-   "name": "Journal of Alloys and Compounds",
-   "count": 43,
-   "core": false
-  },
-  {
    "name": "Diamond and Related Materials",
-   "count": 41,
+   "count": 42,
    "core": false
   },
   {
@@ -298,83 +298,83 @@
  "concepts": [
   {
    "name": "Materials science",
-   "count": 1849
+   "count": 1879
   },
   {
    "name": "Supercapacitor",
-   "count": 1739
+   "count": 1765
   },
   {
    "name": "Capacitance",
-   "count": 714
+   "count": 729
   },
   {
    "name": "Electrode",
-   "count": 641
+   "count": 649
   },
   {
    "name": "Nanotechnology",
-   "count": 500
+   "count": 506
   },
   {
    "name": "Graphene",
-   "count": 462
+   "count": 466
   },
   {
    "name": "Carbon fibers",
-   "count": 395
+   "count": 399
   },
   {
    "name": "Chemical engineering",
-   "count": 378
+   "count": 382
   },
   {
    "name": "Energy storage",
-   "count": 247
+   "count": 254
   },
   {
    "name": "Electrochemistry",
-   "count": 243
+   "count": 247
   },
   {
    "name": "Electrolyte",
-   "count": 233
+   "count": 235
+  },
+  {
+   "name": "Composite number",
+   "count": 178
   },
   {
    "name": "Carbon nanotube",
    "count": 175
   },
   {
-   "name": "Composite number",
-   "count": 174
-  },
-  {
    "name": "Porosity",
-   "count": 158
+   "count": 160
   },
   {
    "name": "Carbonization",
-   "count": 101
+   "count": 104
   },
   {
    "name": "Oxide",
    "count": 85
   },
   {
-   "name": "Anode",
-   "count": 83
+   "name": "Composite material",
+   "count": 84
   },
   {
    "name": "Aerogel",
-   "count": 83
-  },
-  {
-   "name": "Composite material",
-   "count": 82
+   "count": 84
   },
   {
    "name": "Nanocomposite",
-   "count": 82
+   "count": 84
+  },
+  {
+   "name": "Anode",
+   "count": 83
   }
  ],
  "authors_top": [
@@ -438,7 +438,7 @@
   },
   {
    "name": "Tsinghua University",
-   "count": 32
+   "count": 33
   },
   {
    "name": "Harbin Institute of Technology",
@@ -454,7 +454,7 @@
   },
   {
    "name": "Beijing University of Chemical Technology",
-   "count": 25
+   "count": 26
   },
   {
    "name": "Jilin University",
@@ -466,14 +466,14 @@
   },
   {
    "name": "Jiangsu University",
-   "count": 23
+   "count": 24
   },
   {
-   "name": "South China University of Technology",
+   "name": "Beijing Institute of Technology",
    "count": 22
   },
   {
-   "name": "Yeungnam University",
+   "name": "South China University of Technology",
    "count": 22
   }
  ],
@@ -481,92 +481,92 @@
   {
    "name": "石墨烯",
    "category": "material",
-   "count": 523
+   "count": 528
   },
   {
    "name": "比电容",
    "category": "metric",
-   "count": 444
+   "count": 450
   },
   {
    "name": "能量密度",
    "category": "metric",
-   "count": 444
+   "count": 449
   },
   {
    "name": "多孔碳",
    "category": "material",
-   "count": 435
+   "count": 445
   },
   {
    "name": "柔性器件",
    "category": "application",
-   "count": 418
+   "count": 422
   },
   {
    "name": "循环稳定性",
    "category": "metric",
-   "count": 359
+   "count": 364
   },
   {
    "name": "非对称器件",
    "category": "application",
-   "count": 353
+   "count": 359
   },
   {
    "name": "功率密度",
    "category": "metric",
-   "count": 285
+   "count": 288
   },
   {
    "name": "碳纤维/织物",
    "category": "material",
-   "count": 259
+   "count": 262
   },
   {
    "name": "碳纳米管 CNT",
    "category": "material",
-   "count": 247
+   "count": 248
   },
   {
    "name": "杂原子掺杂",
    "category": "strategy",
-   "count": 224
+   "count": 229
   },
   {
    "name": "倍率性能",
    "category": "metric",
-   "count": 222
+   "count": 225
   },
   {
    "name": "活性炭 AC",
    "category": "material",
-   "count": 199
+   "count": 202
   },
   {
    "name": "碳化",
    "category": "strategy",
-   "count": 173
+   "count": 175
   },
   {
    "name": "水热/溶剂热",
    "category": "strategy",
-   "count": 167
+   "count": 170
   },
   {
    "name": "氧化石墨烯 GO/rGO",
    "category": "material",
-   "count": 164
+   "count": 165
   },
   {
    "name": "固态电解质",
    "category": "application",
-   "count": 159
+   "count": 160
   },
   {
    "name": "生物质碳",
    "category": "material",
-   "count": 140
+   "count": 143
   },
   {
    "name": "可穿戴",
@@ -576,12 +576,12 @@
   {
    "name": "碳气凝胶",
    "category": "material",
-   "count": 98
+   "count": 99
   },
   {
    "name": "模板法",
    "category": "strategy",
-   "count": 90
+   "count": 91
   },
   {
    "name": "面电容",
@@ -591,7 +591,7 @@
   {
    "name": "微型超级电容器 MSC",
    "category": "application",
-   "count": 65
+   "count": 68
   },
   {
    "name": "泡沫碳",
@@ -601,7 +601,7 @@
   {
    "name": "自组装",
    "category": "strategy",
-   "count": 51
+   "count": 52
   },
   {
    "name": "化学活化",
@@ -611,7 +611,7 @@
   {
    "name": "MOF 衍生碳",
    "category": "material",
-   "count": 32
+   "count": 33
   },
   {
    "name": "激光加工",
@@ -626,7 +626,7 @@
   {
    "name": "静电纺丝",
    "category": "strategy",
-   "count": 22
+   "count": 23
   },
   {
    "name": "碳点",
@@ -695,8 +695,8 @@
    1100.0,
    2200.0,
    112.0,
-   233.0,
    130.0,
+   233.0,
    246.0,
    375.0,
    193.0,
@@ -705,14 +705,14 @@
    393.0,
    297.0,
    2246.63,
-   370.0,
    1562.0,
+   370.0,
    1043.0,
    286.0,
    276.0,
    1079.0,
-   3762.0,
    232.0,
+   3762.0,
    1224.0,
    213.0,
    110.0,
@@ -727,10 +727,10 @@
    785.0,
    144.4,
    82.1,
-   503.0,
    1575.0,
-   270.0,
+   503.0,
    300.0,
+   270.0,
    381.2,
    1700.0,
    110.0,
@@ -776,9 +776,9 @@
    2092.0,
    824.0,
    264.5,
+   152.9,
    389.0,
    295.0,
-   152.9,
    443.63,
    141.41,
    192.0,
@@ -791,6 +791,7 @@
    293.1,
    597.0,
    107.0,
+   148.0,
    306.0,
    213.1,
    964.0,
@@ -825,13 +826,14 @@
    301.5,
    389.0,
    522.5,
-   148.0,
    347.0,
    160.0,
    330.0,
    926.0,
    425.0,
    2625.8,
+   119.64,
+   356.75,
    220.0,
    385.0,
    283.0,
@@ -845,8 +847,8 @@
    98.37,
    145.0,
    3296.0,
-   263.0,
    976.5,
+   263.0,
    344.0,
    188.0,
    286.0,
@@ -871,8 +873,8 @@
    242.0,
    213.7,
    180.0,
-   120.0,
    1618.0,
+   120.0,
    1050.0,
    78.1,
    982.0,
@@ -887,18 +889,19 @@
    192.0,
    552.48,
    113.87,
+   366.3,
    580.0,
    512.0,
    204.5,
    320.0,
    66.0,
-   366.3,
    342.8,
    148.0,
    361.2,
    1168.79,
    330.0,
    1100.2,
+   214.0,
    431.5,
    1364.3,
    1068.3,
@@ -911,7 +914,6 @@
    1420.0,
    340.0,
    321.78,
-   214.0,
    356.0,
    372.0,
    960.0,
@@ -1102,7 +1104,9 @@
    103.1,
    32.4,
    6.48,
+   66.7,
    47.0,
+   217.6,
    43.2,
    44.64,
    6.78,
@@ -1131,13 +1135,13 @@
    16.7,
    107.2,
    18.6,
-   66.7,
    39.1,
    154.0,
    33.7,
    8.6,
    10.42,
    38.3,
+   11.83,
    22.1,
    32.6,
    82.5,
@@ -1164,6 +1168,7 @@
    34.0,
    98.6,
    29.1,
+   113.0,
    35.57,
    33.82,
    41.34,
@@ -1304,7 +1309,10 @@
    333.6,
    2330.0,
    3500.0,
+   4000.0,
+   3467.0,
    1050.0,
+   9936.8,
    800.0,
    5000.0,
    498.0,
@@ -1323,16 +1331,15 @@
    400.0,
    40000.0,
    487.5,
-   4000.0,
    1125.0,
    359.0,
    900.0,
-   3467.0,
    312.5,
    17000.0,
    2500.0,
    7731.0,
    750.0,
+   5000.0,
    8000.0,
    7000.0,
    5000.0,
@@ -1362,6 +1369,7 @@
    1000.0,
    1727.0,
    275.0,
+   6800.0,
    800.0,
    737.5,
    18027.69,
@@ -1470,7 +1478,7 @@
    [
     0,
     3,
-    42
+    43
    ],
    [
     0,
@@ -1575,12 +1583,12 @@
    [
     2,
     2,
-    31
+    32
    ],
    [
     2,
     3,
-    57
+    58
    ],
    [
     2,
@@ -1590,7 +1598,7 @@
    [
     2,
     5,
-    1
+    2
    ],
    [
     2,
@@ -1605,7 +1613,7 @@
    [
     2,
     8,
-    15
+    16
    ],
    [
     2,
@@ -1620,7 +1628,7 @@
    [
     2,
     11,
-    38
+    40
    ],
    [
     3,
@@ -1635,12 +1643,12 @@
    [
     3,
     2,
-    16
+    17
    ],
    [
     3,
     3,
-    28
+    29
    ],
    [
     3,
@@ -1670,7 +1678,7 @@
    [
     3,
     11,
-    13
+    14
    ],
    [
     4,
@@ -1699,6 +1707,11 @@
    ],
    [
     4,
+    5,
+    1
+   ],
+   [
+    4,
     6,
     2
    ],
@@ -1710,7 +1723,7 @@
    [
     4,
     8,
-    14
+    15
    ],
    [
     4,
@@ -1720,7 +1733,7 @@
    [
     4,
     11,
-    10
+    11
    ],
    [
     5,
@@ -1730,7 +1743,7 @@
    [
     5,
     1,
-    46
+    47
    ],
    [
     5,
@@ -1740,7 +1753,7 @@
    [
     5,
     3,
-    31
+    32
    ],
    [
     5,
@@ -1765,7 +1778,7 @@
    [
     5,
     8,
-    104
+    105
    ],
    [
     5,
@@ -1780,7 +1793,7 @@
    [
     5,
     11,
-    103
+    105
    ],
    [
     6,
@@ -1805,7 +1818,7 @@
    [
     6,
     8,
-    42
+    43
    ],
    [
     6,
@@ -1835,7 +1848,7 @@
    [
     7,
     5,
-    18
+    19
    ],
    [
     7,
@@ -1845,7 +1858,7 @@
    [
     7,
     8,
-    28
+    29
    ],
    [
     7,
@@ -1860,7 +1873,7 @@
    [
     7,
     11,
-    26
+    28
    ],
    [
     8,

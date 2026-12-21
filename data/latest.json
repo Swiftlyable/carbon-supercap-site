@@ -26,6 +26,63 @@
   "classic": false
  },
  {
+  "id": "W7250014223",
+  "doi": "10.1039/d6nr02738e",
+  "title": "Synergistic N and B co-doping in 3D Ti 3 C 2 T x -rGO hydrogel for high-energy-density zinc-ion hybrid supercapacitors",
+  "journal": "Nanoscale",
+  "year": 2027,
+  "cited_by_count": 0,
+  "authors": [
+   "Ziyu Geng",
+   "Yuxuan Jia",
+   "Yanglan Chen",
+   "Jiaqi He",
+   "Xin Zhang",
+   "Colton Jones"
+  ],
+  "type": "article",
+  "tags": [
+   "石墨烯",
+   "氧化石墨烯 GO/rGO",
+   "自组装",
+   "水热/溶剂热",
+   "杂原子掺杂",
+   "能量密度",
+   "功率密度"
+  ],
+  "core_journal": true,
+  "url": "https://doi.org/10.1039/d6nr02738e",
+  "zh_title": "用于高能量密度锌离子混合超级电容器的 3D Ti 3 C 2 T x -rGO 水凝胶中协同 N 和 B 共掺杂",
+  "classic": false
+ },
+ {
+  "id": "W7247784995",
+  "doi": "10.1039/d6cc07120a",
+  "title": "Graphitization-controlled sp 2 –sp 3 engineering of hierarchically porous carbon for high-rate supercapacitors",
+  "journal": "Chemical Communications",
+  "year": 2027,
+  "cited_by_count": 0,
+  "authors": [
+   "Xuhao Jiao",
+   "Huili Liu",
+   "Donghai Wu",
+   "Baocheng Yang",
+   "Binbin Chang",
+   "Yubing Si"
+  ],
+  "type": "article",
+  "tags": [
+   "多孔碳",
+   "模板法",
+   "倍率性能",
+   "循环稳定性"
+  ],
+  "core_journal": true,
+  "url": "https://doi.org/10.1039/d6cc07120a",
+  "zh_title": "用于高倍率超级电容器的分级多孔碳的石墨化控制 sp 2 –sp 3 工程",
+  "classic": false
+ },
+ {
   "id": "W7250216909",
   "doi": "10.1039/d6se01072e",
   "title": "Boron- and iron-modified, direct hydrazine-reduced biocarbon derived from industrial tea waste for supercapacitor energy storage",
@@ -43,7 +100,7 @@
   ],
   "core_journal": false,
   "url": "https://doi.org/10.1039/d6se01072e",
-  "zh_title": "源自工业茶叶废料的硼和铁改性、直接肼还原生物碳，用于超级电容器储能",
+  "zh_title": "来自工业茶叶废料的硼和铁改性、直接肼还原生物碳用于超级电容器储能",
   "classic": false
  },
  {
@@ -68,77 +125,31 @@
   "classic": false
  },
  {
-  "id": "W7250389801",
-  "doi": "10.1021/acsaem.6c03007",
-  "title": "In Situ Growth of Three Dimensional Hierarchical S-Doped Ni/MnO@Carbon Dots Nanosheet Flowers for High-Performance Supercapacitors",
-  "journal": "ACS Applied Energy Materials",
-  "year": 2026,
+  "id": "W7251818352",
+  "doi": "10.1039/d6ra10954c",
+  "title": "Synergistic effect of a barium–copper layered double hydroxides/barium metal–organic framework nanocomposite for advanced energy storage",
+  "journal": "RSC Advances",
+  "year": 2027,
   "cited_by_count": 0,
   "authors": [
-   "Xiujuan Tan",
-   "Hua Yang",
-   "Dong Fang",
-   "Yang Hu"
+   "Hamid Ali",
+   "Mohsin Ali Marwat",
+   "Yaseen Muhammad",
+   "Muhammad Norhaffis Mustafa"
   ],
   "type": "article",
   "tags": [
-   "碳点",
+   "活性炭 AC",
+   "多孔碳",
    "水热/溶剂热",
-   "杂原子掺杂",
-   "比电容",
    "能量密度",
    "功率密度",
-   "倍率性能",
    "循环稳定性",
    "非对称器件"
   ],
-  "core_journal": true,
-  "url": "https://doi.org/10.1021/acsaem.6c03007",
-  "zh_title": "用于高性能超级电容器的三维分层S掺杂Ni/MnO@碳点纳米片花的原位生长",
-  "classic": false
- },
- {
-  "id": "W7250342668",
-  "doi": "10.1021/acsaenm.6c01532",
-  "title": "Generation-Dependent Imidazole Dendrimer Functionalization of Carbon Nanotubes for Supercapacitor Electrodes",
-  "journal": "ACS Applied Engineering Materials",
-  "year": 2026,
-  "cited_by_count": 0,
-  "authors": [
-   "Kaviya Sri Mani",
-   "Eagambaram Murugan"
-  ],
-  "type": "article",
-  "tags": [
-   "碳纳米管 CNT"
-  ],
   "core_journal": false,
-  "url": "https://doi.org/10.1021/acsaenm.6c01532",
-  "zh_title": "用于超级电容器电极的碳纳米管的世代依赖性咪唑树枝状聚合物功能化",
-  "classic": false
- },
- {
-  "id": "W7172421148",
-  "doi": "10.1016/j.jpowsour.2026.242102",
-  "title": "Hollow ZnS/SnS2 heterostructures encapsulated in N, S co-doped carbon nanofibers for high-performance supercapacitors and sodium-ion batteries",
-  "journal": "Journal of Power Sources",
-  "year": 2026,
-  "cited_by_count": 0,
-  "authors": [
-   "Zhihua Leng",
-   "Siqi Guo",
-   "Zhen Yuan",
-   "Yingying Huang",
-   "Jinlin Lu",
-   "Shuo Bao"
-  ],
-  "type": "article",
-  "tags": [
-   "碳纤维/织物"
-  ],
-  "core_journal": true,
-  "url": "https://doi.org/10.1016/j.jpowsour.2026.242102",
-  "zh_title": "N、S共掺杂碳纳米纤维封装的空心ZnS/SnS2异质结构用于高性能超级电容器和钠离子电池",
+  "url": "https://doi.org/10.1039/d6ra10954c",
+  "zh_title": "钡-铜层状双氢氧化物/钡金属-有机骨架纳米复合材料用于先进储能的协同效应",
   "classic": false
  }
 ]
