@@ -4,380 +4,380 @@
    "id": "t:石墨烯",
    "name": "石墨烯",
    "type": "tag",
-   "value": 528,
+   "value": 531,
    "symbolSize": 24.0
   },
   {
    "id": "t:多孔碳",
    "name": "多孔碳",
    "type": "tag",
-   "value": 445,
-   "symbolSize": 23.180430438182242
+   "value": 450,
+   "symbolSize": 23.205746178983233
   },
   {
    "id": "t:化学活化",
    "name": "化学活化",
    "type": "tag",
    "value": 46,
-   "symbolSize": 16.951630263451236
+   "symbolSize": 16.943280514718893
   },
   {
    "id": "t:比电容",
    "name": "比电容",
    "type": "tag",
-   "value": 450,
-   "symbolSize": 23.231861823449954
+   "value": 453,
+   "symbolSize": 23.23638102631528
   },
   {
    "id": "t:能量密度",
    "name": "能量密度",
    "type": "tag",
-   "value": 449,
-   "symbolSize": 23.221598494180867
+   "value": 452,
+   "symbolSize": 23.226180712848592
   },
   {
    "id": "t:柔性器件",
    "name": "柔性器件",
    "type": "tag",
-   "value": 422,
-   "symbolSize": 22.94003592969527
+   "value": 423,
+   "symbolSize": 22.925302064868873
   },
   {
    "id": "t:活性炭 AC",
    "name": "活性炭 AC",
    "type": "tag",
-   "value": 202,
-   "symbolSize": 20.18527087180309
+   "value": 203,
+   "symbolSize": 20.183021525023804
   },
   {
    "id": "t:激光加工",
    "name": "激光加工",
    "type": "tag",
    "value": 28,
-   "symbolSize": 16.302830932359193
+   "symbolSize": 16.296316546090573
   },
   {
    "id": "t:自组装",
    "name": "自组装",
    "type": "tag",
    "value": 52,
-   "symbolSize": 17.13822957230424
+   "symbolSize": 17.129351960254514
   },
   {
    "id": "t:水热/溶剂热",
    "name": "水热/溶剂热",
    "type": "tag",
-   "value": 170,
-   "symbolSize": 19.674237366992124
+   "value": 171,
+   "symbolSize": 19.67480306535024
   },
   {
    "id": "t:非对称器件",
    "name": "非对称器件",
    "type": "tag",
-   "value": 359,
-   "symbolSize": 22.245751890666142
+   "value": 363,
+   "symbolSize": 22.26810630803112
   },
   {
    "id": "t:面电容",
    "name": "面电容",
    "type": "tag",
    "value": 86,
-   "symbolSize": 18.035824424808244
+   "symbolSize": 18.024407642600707
   },
   {
    "id": "t:碳纤维/织物",
    "name": "碳纤维/织物",
    "type": "tag",
-   "value": 262,
-   "symbolSize": 21.04423254309596
+   "value": 263,
+   "symbolSize": 21.037697791689858
   },
   {
    "id": "t:倍率性能",
    "name": "倍率性能",
    "type": "tag",
    "value": 225,
-   "symbolSize": 20.527912098338668
+   "symbolSize": 20.509445549041192
   },
   {
    "id": "t:碳纳米管 CNT",
    "name": "碳纳米管 CNT",
    "type": "tag",
-   "value": 248,
-   "symbolSize": 20.85344416842342
+   "value": 251,
+   "symbolSize": 20.87526750036001
   },
   {
    "id": "t:氧化石墨烯 GO/rGO",
    "name": "氧化石墨烯 GO/rGO",
    "type": "tag",
-   "value": 165,
-   "symbolSize": 19.590169943749473
+   "value": 166,
+   "symbolSize": 19.591222607339212
   },
   {
    "id": "t:循环稳定性",
    "name": "循环稳定性",
    "type": "tag",
-   "value": 364,
-   "symbolSize": 22.30297500534561
+   "value": 366,
+   "symbolSize": 22.302201736426092
   },
   {
    "id": "t:碳化",
    "name": "碳化",
    "type": "tag",
-   "value": 175,
-   "symbolSize": 19.757077330897978
+   "value": 177,
+   "symbolSize": 19.773502691896258
   },
   {
    "id": "t:杂原子掺杂",
    "name": "杂原子掺杂",
    "type": "tag",
-   "value": 229,
-   "symbolSize": 20.585682358056157
+   "value": 234,
+   "symbolSize": 20.638357975446148
   },
   {
    "id": "t:功率密度",
    "name": "功率密度",
    "type": "tag",
-   "value": 288,
-   "symbolSize": 21.385489458759963
+   "value": 289,
+   "symbolSize": 21.377371622246685
   },
   {
    "id": "t:泡沫碳",
    "name": "泡沫碳",
    "type": "tag",
    "value": 56,
-   "symbolSize": 17.25669473639465
+   "symbolSize": 17.24748200298303
   },
   {
    "id": "t:CVD 生长",
    "name": "CVD 生长",
    "type": "tag",
-   "value": 15,
-   "symbolSize": 15.685499656158106
+   "value": 16,
+   "symbolSize": 15.735852146410984
   },
   {
    "id": "t:碳化物衍生碳 CDC",
    "name": "碳化物衍生碳 CDC",
    "type": "tag",
    "value": 6,
-   "symbolSize": 15.066003581778052
+   "symbolSize": 15.062988006905467
   },
   {
    "id": "t:模板法",
    "name": "模板法",
    "type": "tag",
    "value": 91,
-   "symbolSize": 18.151487502672804
+   "symbolSize": 18.139743525812964
   },
   {
    "id": "t:微型超级电容器 MSC",
    "name": "微型超级电容器 MSC",
    "type": "tag",
-   "value": 68,
-   "symbolSize": 17.588702812826366
+   "value": 69,
+   "symbolSize": 17.60476771546876
   },
   {
    "id": "t:生物质碳",
    "name": "生物质碳",
    "type": "tag",
    "value": 143,
-   "symbolSize": 19.20416499866533
+   "symbolSize": 19.189443144563697
   },
   {
    "id": "t:碳气凝胶",
    "name": "碳气凝胶",
    "type": "tag",
    "value": 99,
-   "symbolSize": 18.33012701892219
+   "symbolSize": 18.317877695883727
   },
   {
    "id": "t:可穿戴",
    "name": "可穿戴",
    "type": "tag",
    "value": 115,
-   "symbolSize": 18.666937221594374
+   "symbolSize": 18.653735109652224
   },
   {
    "id": "t:固态电解质",
    "name": "固态电解质",
    "type": "tag",
-   "value": 160,
-   "symbolSize": 19.5048188256318
+   "value": 161,
+   "symbolSize": 19.50637363962288
   },
   {
    "id": "t:MOF 衍生碳",
    "name": "MOF 衍生碳",
    "type": "tag",
-   "value": 33,
-   "symbolSize": 16.5
+   "value": 34,
+   "symbolSize": 16.530417590571602
   },
   {
    "id": "t:焊接/交联",
    "name": "焊接/交联",
    "type": "tag",
    "value": 15,
-   "symbolSize": 15.685499656158106
+   "symbolSize": 15.680731613632036
   },
   {
    "id": "t:静电纺丝",
    "name": "静电纺丝",
    "type": "tag",
    "value": 23,
-   "symbolSize": 16.087117774841804
+   "symbolSize": 16.08121361089196
   },
   {
    "id": "t:纤维状器件",
    "name": "纤维状器件",
    "type": "tag",
    "value": 13,
-   "symbolSize": 15.56911478615212
+   "symbolSize": 15.564675980127257
   },
   {
    "id": "t:冷冻干燥/冰模板",
    "name": "冷冻干燥/冰模板",
    "type": "tag",
    "value": 24,
-   "symbolSize": 16.132007163556104
+   "symbolSize": 16.125976013810934
   },
   {
    "id": "t:3D 打印",
    "name": "3D 打印",
    "type": "tag",
    "value": 15,
-   "symbolSize": 15.685499656158106
+   "symbolSize": 15.680731613632036
   },
   {
    "id": "t:碳点",
    "name": "碳点",
    "type": "tag",
-   "value": 17,
-   "symbolSize": 15.794351406413183
+   "value": 18,
+   "symbolSize": 15.841149235796646
   },
   {
    "id": "t:炭黑 CB",
    "name": "炭黑 CB",
    "type": "tag",
    "value": 8,
-   "symbolSize": 15.230914909793327
+   "symbolSize": 15.227432823864431
   },
   {
    "id": "p:W4391908136",
    "name": "Electrode materials for supercapacitors: A co",
    "zh_title": "超级电容器电极材料：进展和性能的全面回顾",
    "type": "paper",
-   "value": 512,
+   "value": 516,
    "year": 2024,
    "doi": "10.1016/j.est.2024.110698",
    "journal": "Journal of Energy Storage",
    "core_journal": true,
-   "symbolSize": 12.974838802163998
+   "symbolSize": 12.979786129871115
   },
   {
    "id": "p:W4400858737",
    "name": "Supercapacitors: Overcoming current limitatio",
    "zh_title": "超级电容器：克服当前限制并为下一代储能指明方向",
    "type": "paper",
-   "value": 372,
+   "value": 374,
    "year": 2024,
    "doi": "10.1016/j.jiec.2024.07.014",
    "journal": "Journal of Industrial and Engineering Chemistry",
    "core_journal": false,
-   "symbolSize": 12.771839619986075
+   "symbolSize": 12.775245859333989
   },
   {
    "id": "p:W4393006954",
    "name": "Developments in conducting polymer-, metal ox",
    "zh_title": "用于超级电容器的导电聚合物、金属氧化物和碳纳米管复合电极材料的发展：综述",
    "type": "paper",
-   "value": 348,
+   "value": 354,
    "year": 2024,
    "doi": "10.1039/d3ra08312h",
    "journal": "RSC Advances",
    "core_journal": false,
-   "symbolSize": 12.729477292873463
-  },
-  {
-   "id": "p:W4409549447",
-   "name": "Exploring recent advances in the versatility ",
-   "zh_title": "探索下一代超级电容器应用碳材料的多功能性和效率的最新进展：全面综述",
-   "type": "paper",
-   "value": 164,
-   "year": 2025,
-   "doi": "10.1016/j.pmatsci.2025.101493",
-   "journal": "Progress in Materials Science",
-   "core_journal": true,
-   "symbolSize": 12.552309784847063
+   "symbolSize": 12.740334917814138
   },
   {
    "id": "p:W4401064899",
    "name": "Shaping the future of energy: The rise of sup",
    "zh_title": "塑造能源的未来：过去五年超级电容器的崛起和进展",
    "type": "paper",
-   "value": 263,
+   "value": 265,
    "year": 2024,
    "doi": "10.1016/j.est.2024.113040",
    "journal": "Journal of Energy Storage",
    "core_journal": true,
-   "symbolSize": 12.551685759409086
+   "symbolSize": 12.556493067058899
+  },
+  {
+   "id": "p:W4409549447",
+   "name": "Exploring recent advances in the versatility ",
+   "zh_title": "探索下一代超级电容器应用碳材料的多功能性和效率的最新进展：全面综述",
+   "type": "paper",
+   "value": 165,
+   "year": 2025,
+   "doi": "10.1016/j.pmatsci.2025.101493",
+   "journal": "Progress in Materials Science",
+   "core_journal": true,
+   "symbolSize": 12.556158529125414
   },
   {
    "id": "p:W4408260458",
    "name": "Biomass‐Derived Carbon and Their Composites f",
    "zh_title": "用于超级电容器应用的生物质衍生碳及其复合材料：来源、功能和机制",
    "type": "paper",
-   "value": 162,
+   "value": 165,
    "year": 2025,
    "doi": "10.1002/ece2.70000",
    "journal": "EcoEnergy",
    "core_journal": false,
-   "symbolSize": 12.544541819792471
+   "symbolSize": 12.556158529125414
   },
   {
    "id": "p:W4392137229",
    "name": "Versatile carbon-based materials from biomass",
    "zh_title": "用于先进电化学储能系统的多功能碳基生物质材料",
    "type": "paper",
-   "value": 259,
+   "value": 261,
    "year": 2024,
    "doi": "10.1016/j.esci.2024.100249",
    "journal": "eScience",
    "core_journal": true,
-   "symbolSize": 12.5419609103572
+   "symbolSize": 12.546841893935627
   },
   {
    "id": "p:W4407290122",
    "name": "Advanced strategies for enhancing electrochem",
    "zh_title": "增强超级电容器中 NiAl LDH 电极电化学性能的先进策略",
    "type": "paper",
-   "value": 153,
+   "value": 155,
    "year": 2025,
    "doi": "10.1016/j.ccr.2025.216497",
    "journal": "Coordination Chemistry Reviews",
    "core_journal": false,
-   "symbolSize": 12.50836372389348
+   "symbolSize": 12.51658274425321
   },
   {
    "id": "p:W4399903006",
    "name": "Biomass-derived carbon applications in the fi",
    "zh_title": "生物质碳在超级电容器领域的应用：进展与展望",
    "type": "paper",
-   "value": 226,
+   "value": 229,
    "year": 2024,
    "doi": "10.1016/j.cej.2024.153311",
    "journal": "Chemical Engineering Journal",
    "core_journal": true,
-   "symbolSize": 12.455504590549914
+   "symbolSize": 12.463867492825804
   },
   {
    "id": "p:W4403267714",
    "name": "Supercapacitors for energy storage applicatio",
    "zh_title": "用于储能应用的超级电容器：材料、器件和未来方向：全面综述",
    "type": "paper",
-   "value": 223,
+   "value": 225,
    "year": 2024,
    "doi": "10.1016/j.jallcom.2024.176924",
    "journal": "Journal of Alloys and Compounds",
    "core_journal": false,
-   "symbolSize": 12.447030426890105
+   "symbolSize": 12.452692377416188
   },
   {
    "id": "p:W4214911243",
@@ -396,84 +396,84 @@
    "name": "Recent Advances in Laser‐Induced Graphene: Me",
    "zh_title": "激光诱导石墨烯的最新进展：机理、制造、性能及其在柔性电子产品中的应用",
    "type": "paper",
-   "value": 542,
+   "value": 547,
    "year": 2022,
    "doi": "10.1002/adfm.202205158",
    "journal": "Advanced Functional Materials",
    "core_journal": true,
-   "symbolSize": 12.411039750063644
+   "symbolSize": 12.416878152443742
   },
   {
    "id": "p:W4377138451",
    "name": "Ultralight MXene/carbon nanotube composite ae",
    "zh_title": "用于高性能柔性超级电容器的超轻MXene/碳纳米管复合气凝胶",
    "type": "paper",
-   "value": 335,
+   "value": 338,
    "year": 2023,
    "doi": "10.1007/s42114-023-00675-8",
    "journal": "Advanced Composites and Hybrid Materials",
    "core_journal": true,
-   "symbolSize": 12.405297606838438
+   "symbolSize": 12.41095955736452
   },
   {
    "id": "p:W4385368229",
    "name": "Lignins as Promising Renewable Biopolymers an",
    "zh_title": "木质素作为高性能材料的有前景的可再生生物聚合物和生物活性化合物",
    "type": "paper",
-   "value": 328,
+   "value": 332,
    "year": 2023,
    "doi": "10.3390/polym15153177",
    "journal": "Polymers",
    "core_journal": false,
-   "symbolSize": 12.391887316993296
+   "symbolSize": 12.39958487580927
   },
   {
    "id": "p:W4391646396",
    "name": "Ti 3 C 2 T x MXene/carbon composites for adva",
    "zh_title": "用于先进超级电容器的 Ti 3 C 2 T x MXene/碳复合材料：合成、进展和前景",
    "type": "paper",
-   "value": 203,
+   "value": 204,
    "year": 2024,
    "doi": "10.1002/cey2.501",
    "journal": "Carbon Energy",
    "core_journal": true,
-   "symbolSize": 12.387457578891318
+   "symbolSize": 12.39057232954844
   },
   {
    "id": "p:W4390598048",
    "name": "Recent advances and challenges in biomass-der",
    "zh_title": "用于超级电容器的生物质衍生碳材料的最新进展和挑战：综述",
    "type": "paper",
-   "value": 200,
+   "value": 201,
    "year": 2024,
    "doi": "10.1016/j.fuel.2023.130795",
    "journal": "Fuel",
    "core_journal": false,
-   "symbolSize": 12.378020884216717
+   "symbolSize": 12.381182008521716
   },
   {
    "id": "p:W4407272469",
    "name": "MXene/Biomass-derived activated carbon compos",
    "zh_title": "用于超级电容器应用的 MXene/生物质衍生活性炭复合材料",
    "type": "paper",
-   "value": 118,
+   "value": 121,
    "year": 2025,
    "doi": "10.1016/j.carbon.2025.120101",
    "journal": "Carbon",
    "core_journal": true,
-   "symbolSize": 12.344135543375712
+   "symbolSize": 12.359994418322964
   },
   {
    "id": "p:W4386269749",
    "name": "Activation of biomass-derived porous carbon f",
    "zh_title": "用于超级电容器的生物质衍生多孔碳的活化：综述",
    "type": "paper",
-   "value": 296,
+   "value": 298,
    "year": 2023,
    "doi": "10.1016/j.cclet.2023.109007",
    "journal": "Chinese Chemical Letters",
    "core_journal": false,
-   "symbolSize": 12.326709458998579
+   "symbolSize": 12.330984409542497
   },
   {
    "id": "p:W4405137783",
@@ -516,24 +516,36 @@
    "name": "Recent progress in carbon-based materials for",
    "zh_title": "超级电容器电极用碳基材料的最新进展：综述",
    "type": "paper",
-   "value": 973,
+   "value": 974,
    "year": 2020,
    "doi": "10.1007/s10853-020-05157-6",
    "journal": "Journal of Materials Science",
    "core_journal": false,
-   "symbolSize": 12.18321980342197
+   "symbolSize": 12.183873436357853
   },
   {
    "id": "p:W4285384230",
    "name": "Recent progress on biomass waste derived acti",
    "zh_title": "生物质废弃物衍生活性炭电极材料用于超级电容器的最新进展——综述",
    "type": "paper",
-   "value": 342,
+   "value": 343,
    "year": 2022,
    "doi": "10.1016/j.est.2022.105290",
    "journal": "Journal of Energy Storage",
    "core_journal": true,
-   "symbolSize": 12.11843137606273
+   "symbolSize": 12.120285715771578
+  },
+  {
+   "id": "p:W4407206055",
+   "name": "Electrospun Carbon Nanofibers for Clean Energ",
+   "zh_title": "用于清洁能源应用的静电纺碳纳米纤维：综合综述",
+   "type": "paper",
+   "value": 81,
+   "year": 2025,
+   "doi": "10.1002/eom2.12517",
+   "journal": "EcoMat",
+   "core_journal": false,
+   "symbolSize": 12.106926983496118
   },
   {
    "id": "p:W4321997083",
@@ -548,52 +560,40 @@
    "symbolSize": 12.105921632276415
   },
   {
-   "id": "p:W4407206055",
-   "name": "Electrospun Carbon Nanofibers for Clean Energ",
-   "zh_title": "用于清洁能源应用的静电纺碳纳米纤维：综合综述",
-   "type": "paper",
-   "value": 80,
-   "year": 2025,
-   "doi": "10.1002/eom2.12517",
-   "journal": "EcoMat",
-   "core_journal": false,
-   "symbolSize": 12.09911136102202
-  },
-  {
    "id": "p:W3162109060",
    "name": "Biomass derived carbon for supercapacitor app",
    "zh_title": "用于超级电容器应用的生物质衍生碳：综述",
    "type": "paper",
-   "value": 509,
+   "value": 511,
    "year": 2021,
    "doi": "10.1016/j.est.2021.102646",
    "journal": "Journal of Energy Storage",
    "core_journal": true,
-   "symbolSize": 12.07110292494364
+   "symbolSize": 12.073595942764552
   },
   {
    "id": "p:W4396507278",
    "name": "Doping effect and oxygen vacancy engineering ",
    "zh_title": "高性能超级电容器用镍锰层状双氢氧化物的掺杂效应和氧空位工程",
    "type": "paper",
-   "value": 122,
+   "value": 123,
    "year": 2024,
    "doi": "10.1016/j.nanoen.2024.109690",
    "journal": "Nano Energy",
    "core_journal": true,
-   "symbolSize": 12.06519416344445
+   "symbolSize": 12.070351804904611
   },
   {
    "id": "p:W4401658876",
    "name": "Two-dimensional MXene based innovative electr",
    "zh_title": "用于超级电容器的二维MXene基创新电极材料：最新进展和前景",
    "type": "paper",
-   "value": 119,
+   "value": 120,
    "year": 2024,
    "doi": "10.1016/j.fuel.2024.132783",
    "journal": "Fuel",
    "core_journal": false,
-   "symbolSize": 12.049465827536517
+   "symbolSize": 12.054751876464127
   },
   {
    "id": "p:W4395083853",
@@ -636,35 +636,47 @@
    "name": "Trehalose-enhanced ionic conductive hydrogels",
    "zh_title": "海藻糖增强离子导电水凝胶具有极高的拉伸性、自粘性和抗冻能力，适用于柔性应变传感器和全固态超级电容器",
    "type": "paper",
-   "value": 168,
+   "value": 169,
    "year": 2023,
    "doi": "10.1016/j.cej.2023.144849",
    "journal": "Chemical Engineering Journal",
    "core_journal": true,
-   "symbolSize": 11.967567166766722
-  },
-  {
-   "id": "p:W3008309809",
-   "name": "Porous Carbons: Structure‐Oriented Design and",
-   "zh_title": "多孔碳：面向结构的设计和多功能应用",
-   "type": "paper",
-   "value": 685,
-   "year": 2020,
-   "doi": "10.1002/adfm.201909265",
-   "journal": "Advanced Functional Materials",
-   "core_journal": true,
-   "symbolSize": 11.959942036369902
+   "symbolSize": 11.971325084688136
   },
   {
    "id": "p:W4400519565",
    "name": "2D (Ti3C2Tx) MXene: A comprehensive review of",
    "zh_title": "2D (Ti3C2Tx) MXene：综合回顾合成方案的进展、超级电容器的应用、可持续发展目标和未来前景",
    "type": "paper",
-   "value": 102,
+   "value": 104,
    "year": 2024,
    "doi": "10.1016/j.est.2024.112741",
    "journal": "Journal of Energy Storage",
    "core_journal": true,
+   "symbolSize": 11.964410971969244
+  },
+  {
+   "id": "p:W3008309809",
+   "name": "Porous Carbons: Structure‐Oriented Design and",
+   "zh_title": "多孔碳：面向结构的设计和多功能应用",
+   "type": "paper",
+   "value": 687,
+   "year": 2020,
+   "doi": "10.1002/adfm.201909265",
+   "journal": "Advanced Functional Materials",
+   "core_journal": true,
+   "symbolSize": 11.96179637607875
+  },
+  {
+   "id": "p:W4394768357",
+   "name": "Structure, Properties, and Preparation of MXe",
+   "zh_title": "MXene的结构、性能、制备及其复合材料在超级电容器中的应用",
+   "type": "paper",
+   "value": 102,
+   "year": 2024,
+   "doi": "10.3390/inorganics12040112",
+   "journal": "Inorganics",
+   "core_journal": false,
    "symbolSize": 11.952161262900919
   },
   {
@@ -672,43 +684,31 @@
    "name": "Fundamentals and Scientific Challenges in Str",
    "zh_title": "锌离子混合超级电容器正极材料结构设计的基础和科学挑战",
    "type": "paper",
-   "value": 258,
+   "value": 259,
    "year": 2022,
    "doi": "10.1002/aenm.202202303",
    "journal": "Advanced Energy Materials",
    "core_journal": true,
-   "symbolSize": 11.939506320652503
+   "symbolSize": 11.9419609103572
   },
   {
    "id": "p:W4388572919",
    "name": "Ultrahigh surface area hierarchical porous ca",
    "zh_title": "通过新型 KOH 活化策略从生物质中提取超高表面积分级多孔碳，用于高性能超级电容器",
    "type": "paper",
-   "value": 157,
+   "value": 160,
    "year": 2023,
    "doi": "10.1016/j.ijhydene.2023.10.319",
    "journal": "International Journal of Hydrogen Energy",
    "core_journal": false,
-   "symbolSize": 11.924697060866487
-  },
-  {
-   "id": "p:W4394768357",
-   "name": "Structure, Properties, and Preparation of MXe",
-   "zh_title": "MXene的结构、性能、制备及其复合材料在超级电容器中的应用",
-   "type": "paper",
-   "value": 96,
-   "year": 2024,
-   "doi": "10.3390/inorganics12040112",
-   "journal": "Inorganics",
-   "core_journal": false,
-   "symbolSize": 11.913931876923826
+   "symbolSize": 11.93667795151338
   },
   {
    "id": "p:W2914972337",
    "name": "Review of supercapacitors: Materials and devi",
    "zh_title": "超级电容器综述：材料与器件",
    "type": "paper",
-   "value": 2238,
+   "value": 2241,
    "year": 2019,
    "doi": "10.1016/j.est.2019.01.010",
    "journal": "Journal of Energy Storage",
@@ -812,6 +812,18 @@
    "symbolSize": 11.823865501688033
   },
   {
+   "id": "p:W4320737504",
+   "name": "Ti 3 C 2 T x MXene embedded metal–organic fra",
+   "zh_title": "Ti 3 C 2 T x MXene嵌入金属有机骨架多孔电纺碳纳米纤维作为超级电容器的独立电极",
+   "type": "paper",
+   "value": 129,
+   "year": 2023,
+   "doi": "10.1039/d2ta09726e",
+   "journal": "Journal of Materials Chemistry A",
+   "core_journal": true,
+   "symbolSize": 11.800450250050028
+  },
+  {
    "id": "p:W4316467794",
    "name": "MXene-Carbon Nanotube Composites: Properties ",
    "zh_title": "MXene-碳纳米管复合材料：性能和应用",
@@ -824,40 +836,28 @@
    "symbolSize": 11.800450250050028
   },
   {
-   "id": "p:W4320737504",
-   "name": "Ti 3 C 2 T x MXene embedded metal–organic fra",
-   "zh_title": "Ti 3 C 2 T x MXene嵌入金属有机骨架多孔电纺碳纳米纤维作为超级电容器的独立电极",
-   "type": "paper",
-   "value": 128,
-   "year": 2023,
-   "doi": "10.1039/d2ta09726e",
-   "journal": "Journal of Materials Chemistry A",
-   "core_journal": true,
-   "symbolSize": 11.795531575105565
-  },
-  {
    "id": "p:W3136529912",
    "name": "3D Porous Oxidation‐Resistant MXene/Graphene ",
    "zh_title": "原位锌模板诱导的 3D 多孔抗氧化 MXene/石墨烯结构用于高性能超级电容器",
    "type": "paper",
-   "value": 320,
+   "value": 322,
    "year": 2021,
    "doi": "10.1002/adfm.202101087",
    "journal": "Advanced Functional Materials",
    "core_journal": true,
-   "symbolSize": 11.776207380860479
+   "symbolSize": 11.780163699418951
   },
   {
    "id": "p:W3126739725",
    "name": "Green activation of sustainable resources to ",
    "zh_title": "绿色活化可持续资源合成氮掺杂富氧多孔碳纳米片用于高性能超级电容器",
    "type": "paper",
-   "value": 318,
+   "value": 319,
    "year": 2021,
    "doi": "10.1016/j.cej.2021.128673",
    "journal": "Chemical Engineering Journal",
    "core_journal": true,
-   "symbolSize": 11.772226335150531
+   "symbolSize": 11.774219968202528
   },
   {
    "id": "p:W7122368682",
@@ -884,6 +884,30 @@
    "symbolSize": 11.762163483840716
   },
   {
+   "id": "p:W7140441203",
+   "name": "Progress and challenges in carbon nanomateria",
+   "zh_title": "碳纳米材料超级电容器的进展与挑战：迈向可持续高能量存储",
+   "type": "paper",
+   "value": 28,
+   "year": 2026,
+   "doi": "10.1016/j.rser.2026.116930",
+   "journal": "Renewable and Sustainable Energy Reviews",
+   "core_journal": true,
+   "symbolSize": 11.74485039691847
+  },
+  {
+   "id": "p:W3006269673",
+   "name": "Recent progress of biomass-derived carbon mat",
+   "zh_title": "超级电容器用生物质碳材料的最新进展",
+   "type": "paper",
+   "value": 484,
+   "year": 2020,
+   "doi": "10.1016/j.jpowsour.2020.227794",
+   "journal": "Journal of Power Sources",
+   "core_journal": true,
+   "symbolSize": 11.73908788328332
+  },
+  {
    "id": "p:W4411228248",
    "name": "Engineering a 3D conductive polythiophene net",
    "zh_title": "为伪装可穿戴电致变色超级电容器设备设计具有构象锁定的 3D 导电聚噻吩网络",
@@ -908,40 +932,16 @@
    "symbolSize": 11.735230860204304
   },
   {
-   "id": "p:W3006269673",
-   "name": "Recent progress of biomass-derived carbon mat",
-   "zh_title": "超级电容器用生物质碳材料的最新进展",
-   "type": "paper",
-   "value": 481,
-   "year": 2020,
-   "doi": "10.1016/j.jpowsour.2020.227794",
-   "journal": "Journal of Power Sources",
-   "core_journal": true,
-   "symbolSize": 11.735135656083646
-  },
-  {
-   "id": "p:W7140441203",
-   "name": "Progress and challenges in carbon nanomateria",
-   "zh_title": "碳纳米材料超级电容器的进展与挑战：迈向可持续高能量存储",
-   "type": "paper",
-   "value": 27,
-   "year": 2026,
-   "doi": "10.1016/j.rser.2026.116930",
-   "journal": "Renewable and Sustainable Energy Reviews",
-   "core_journal": true,
-   "symbolSize": 11.722498445968588
-  },
-  {
    "id": "p:W3091383201",
    "name": "Flexible Electronics: Status, Challenges and ",
    "zh_title": "柔性电子产品：现状、挑战和机遇",
    "type": "paper",
-   "value": 456,
+   "value": 458,
    "year": 2020,
    "doi": "10.3389/felec.2020.594003",
    "journal": "Frontiers in Electronics",
    "core_journal": false,
-   "symbolSize": 11.701210426769114
+   "symbolSize": 11.703991938787983
   },
   {
    "id": "p:W4414396404",
@@ -958,7 +958,7 @@
   {
    "id": "p:W4319333701",
    "name": "3D Printed Nitrogen‐Doped Thick Carbon Archit",
-   "zh_title": "用于超级电容器的 3D 打印掺氮厚碳结构：墨水流变学和电化学性能",
+   "zh_title": "用于超级电容器的 3D 打印掺氮厚碳结构：油墨流变学和电化学性能",
    "type": "paper",
    "value": 108,
    "year": 2023,
@@ -1008,17 +1008,17 @@
    "name": "Direct-ink writing 3D printed energy storage ",
    "zh_title": "直接墨水书写3D打印储能装置：从材料选择性、设计和优化策略到多样化应用",
    "type": "paper",
-   "value": 170,
+   "value": 171,
    "year": 2022,
    "doi": "10.1016/j.mattod.2022.03.014",
    "journal": "Materials Today",
    "core_journal": true,
-   "symbolSize": 11.675060961908493
+   "symbolSize": 11.678775055464406
   },
   {
    "id": "p:W4293088962",
    "name": "Wood-derived biochar as thick electrodes for ",
-   "zh_title": "木材生物炭作为高性能超级电容器的厚电极",
+   "zh_title": "木质生物炭作为高性能超级电容器的厚电极",
    "type": "paper",
    "value": 169,
    "year": 2022,
@@ -1044,12 +1044,24 @@
    "name": "Electrospun MXene/carbon nanofibers as superc",
    "zh_title": "静电纺MXene/碳纳米纤维作为超级电容器电极",
    "type": "paper",
-   "value": 687,
+   "value": 688,
    "year": 2019,
    "doi": "10.1039/c8ta09810g",
    "journal": "Journal of Materials Chemistry A",
    "core_journal": true,
-   "symbolSize": 11.661796376078751
+   "symbolSize": 11.66272152546452
+  },
+  {
+   "id": "p:W3139434491",
+   "name": "A review of charge storage in porous carbon-b",
+   "zh_title": "多孔碳基超级电容器电荷存储的综述",
+   "type": "paper",
+   "value": 264,
+   "year": 2021,
+   "doi": "10.1016/s1872-5805(21)60004-5",
+   "journal": "New Carbon Materials",
+   "core_journal": false,
+   "symbolSize": 11.654093948440652
   },
   {
    "id": "p:W3208083492",
@@ -1061,18 +1073,6 @@
    "doi": "10.1016/j.est.2021.103366",
    "journal": "Journal of Energy Storage",
    "core_journal": true,
-   "symbolSize": 11.649268431118312
-  },
-  {
-   "id": "p:W3139434491",
-   "name": "A review of charge storage in porous carbon-b",
-   "zh_title": "多孔碳基超级电容器电荷存储的综述",
-   "type": "paper",
-   "value": 262,
-   "year": 2021,
-   "doi": "10.1016/s1872-5805(21)60004-5",
-   "journal": "New Carbon Materials",
-   "core_journal": false,
    "symbolSize": 11.649268431118312
   },
   {
@@ -1100,9 +1100,33 @@
    "symbolSize": 11.632709307895357
   },
   {
+   "id": "p:W4210666724",
+   "name": "Human motion-driven self-powered stretchable ",
+   "zh_title": "基于激光诱导石墨烯泡沫的人体运动驱动自供电可拉伸传感平台",
+   "type": "paper",
+   "value": 156,
+   "year": 2022,
+   "doi": "10.1063/5.0077667",
+   "journal": "Applied Physics Reviews",
+   "core_journal": false,
+   "symbolSize": 11.620652823533543
+  },
+  {
+   "id": "p:W3110234190",
+   "name": "Maximizing ion accessibility in MXene-knotted",
+   "zh_title": "最大化 MXene 结碳纳米管复合电极中的离子可及性，用于高速电化学储能",
+   "type": "paper",
+   "value": 400,
+   "year": 2020,
+   "doi": "10.1038/s41467-020-19992-3",
+   "journal": "Nature Communications",
+   "core_journal": true,
+   "symbolSize": 11.617945079842935
+  },
+  {
    "id": "p:W4280511089",
    "name": "Wood‐Derived High‐Mass‐Loading MnO2 Composite",
-   "zh_title": "木材衍生的高质量负载二氧化锰复合碳电极可实现高能量密度和高倍率超级电容器",
+   "zh_title": "木材衍生的高质量负载MnO2复合碳电极可实现高能量密度和高倍率超级电容器",
    "type": "paper",
    "value": 155,
    "year": 2022,
@@ -1110,30 +1134,6 @@
    "journal": "Small",
    "core_journal": true,
    "symbolSize": 11.616582744253211
-  },
-  {
-   "id": "p:W4210666724",
-   "name": "Human motion-driven self-powered stretchable ",
-   "zh_title": "基于激光诱导石墨烯泡沫的人体运动驱动自供电可拉伸传感平台",
-   "type": "paper",
-   "value": 155,
-   "year": 2022,
-   "doi": "10.1063/5.0077667",
-   "journal": "Applied Physics Reviews",
-   "core_journal": false,
-   "symbolSize": 11.616582744253211
-  },
-  {
-   "id": "p:W3110234190",
-   "name": "Maximizing ion accessibility in MXene-knotted",
-   "zh_title": "最大化 MXene 结碳纳米管复合电极中的离子可及性，用于高速电化学储能",
-   "type": "paper",
-   "value": 398,
-   "year": 2020,
-   "doi": "10.1038/s41467-020-19992-3",
-   "journal": "Nature Communications",
-   "core_journal": true,
-   "symbolSize": 11.614760247007231
   },
   {
    "id": "p:W4316591931",
@@ -1164,7 +1164,7 @@
    "name": "All Pseudocapacitive MXene‐RuO 2 Asymmetric S",
    "zh_title": "所有赝电容 MXene-RuO 2 非对称超级电容器",
    "type": "paper",
-   "value": 1075,
+   "value": 1076,
    "year": 2018,
    "doi": "10.1002/aenm.201703043",
    "journal": "Advanced Energy Materials",
@@ -1176,12 +1176,24 @@
    "name": "Phosphorus-doped thick carbon electrode for h",
    "zh_title": "用于高能量密度和长寿命超级电容器的磷掺杂厚碳电极",
    "type": "paper",
-   "value": 241,
+   "value": 242,
    "year": 2021,
    "doi": "10.1016/j.cej.2021.128767",
    "journal": "Chemical Engineering Journal",
    "core_journal": true,
-   "symbolSize": 11.596262536771299
+   "symbolSize": 11.598889201277524
+  },
+  {
+   "id": "p:W2973069917",
+   "name": "Fast Gelation of Ti3C2Tx MXene Initiated by M",
+   "zh_title": "金属离子引发 Ti3C2TX MXene 的快速凝胶化",
+   "type": "paper",
+   "value": 612,
+   "year": 2019,
+   "doi": "10.1002/adma.201902432",
+   "journal": "Advanced Materials",
+   "core_journal": true,
+   "symbolSize": 11.588275362627009
   },
   {
    "id": "p:W4308116012",
@@ -1196,18 +1208,6 @@
    "symbolSize": 11.587339860338002
   },
   {
-   "id": "p:W2973069917",
-   "name": "Fast Gelation of Ti3C2Tx MXene Initiated by M",
-   "zh_title": "金属离子引发 Ti3C2TX MXene 的快速凝胶化",
-   "type": "paper",
-   "value": 610,
-   "year": 2019,
-   "doi": "10.1002/adma.201902432",
-   "journal": "Advanced Materials",
-   "core_journal": true,
-   "symbolSize": 11.586193775022412
-  },
-  {
    "id": "p:W4413107780",
    "name": "Sustainable MXene/Conductive Cellulose Hetero",
    "zh_title": "用于 3D 打印高面能量密度微型超级电容器和自供电集成系统的可持续 MXene/导电纤维素异质油墨",
@@ -1220,64 +1220,76 @@
    "symbolSize": 11.582577001125355
   },
   {
-   "id": "p:W2965636877",
-   "name": "Recent progress in metal-organic frameworks-b",
-   "zh_title": "金属有机骨架水凝胶和气凝胶及其应用的最新进展",
-   "type": "paper",
-   "value": 592,
-   "year": 2019,
-   "doi": "10.1016/j.ccr.2019.213016",
-   "journal": "Coordination Chemistry Reviews",
-   "core_journal": false,
-   "symbolSize": 11.56714688360092
-  },
-  {
    "id": "p:W3017409572",
    "name": "In Situ Ice Template Approach to Fabricate 3D",
    "zh_title": "原位冰模板法制造用于高性能超级电容器的 3D 柔性 MXene 薄膜电极",
    "type": "paper",
-   "value": 369,
+   "value": 370,
    "year": 2020,
    "doi": "10.1002/adfm.202000922",
    "journal": "Advanced Functional Materials",
    "core_journal": true,
-   "symbolSize": 11.566695861964927
+   "symbolSize": 11.568415067435401
+  },
+  {
+   "id": "p:W2965636877",
+   "name": "Recent progress in metal-organic frameworks-b",
+   "zh_title": "金属有机骨架水凝胶和气凝胶及其应用的最新进展",
+   "type": "paper",
+   "value": 593,
+   "year": 2019,
+   "doi": "10.1016/j.ccr.2019.213016",
+   "journal": "Coordination Chemistry Reviews",
+   "core_journal": false,
+   "symbolSize": 11.568220119305751
+  },
+  {
+   "id": "p:W4414354285",
+   "name": "MXene‐Supported Vanadium Sulfide Composites R",
+   "zh_title": "定制碳纳米管网络增强 MXene 支撑的硫化钒复合材料，用于高性能超级电容器",
+   "type": "paper",
+   "value": 34,
+   "year": 2025,
+   "doi": "10.1002/smll.202507971",
+   "journal": "Small",
+   "core_journal": true,
+   "symbolSize": 11.564633131713737
   },
   {
    "id": "p:W3009923537",
    "name": "Wood‐Derived Lightweight and Elastic Carbon A",
    "zh_title": "用于压力传感和能量存储的木材衍生轻质弹性碳气凝胶",
    "type": "paper",
-   "value": 348,
+   "value": 349,
    "year": 2020,
    "doi": "10.1002/adfm.201910292",
    "journal": "Advanced Functional Materials",
    "core_journal": true,
-   "symbolSize": 11.529477292873464
+   "symbolSize": 11.531299798380404
   },
   {
    "id": "p:W3003999636",
    "name": "3D‐Printed Stretchable Micro‐Supercapacitor w",
    "zh_title": "具有卓越面积性能的 3D 打印可拉伸微型超级电容器",
    "type": "paper",
-   "value": 348,
+   "value": 349,
    "year": 2020,
    "doi": "10.1002/aenm.201903794",
    "journal": "Advanced Energy Materials",
    "core_journal": true,
-   "symbolSize": 11.529477292873464
+   "symbolSize": 11.531299798380404
   },
   {
-   "id": "p:W4414354285",
-   "name": "MXene‐Supported Vanadium Sulfide Composites R",
-   "zh_title": "定制碳纳米管网络增强 MXene 支撑的硫化钒复合材料，用于高性能超级电池",
+   "id": "p:W3127767413",
+   "name": "Heteroatoms doped porous carbon derived from ",
+   "zh_title": "源自废马铃薯皮的杂原子掺杂多孔碳用于超级电容器",
    "type": "paper",
-   "value": 32,
-   "year": 2025,
-   "doi": "10.1002/smll.202507971",
-   "journal": "Small",
-   "core_journal": true,
-   "symbolSize": 11.527153778487568
+   "value": 214,
+   "year": 2021,
+   "doi": "10.1016/j.renene.2021.01.077",
+   "journal": "Renewable Energy",
+   "core_journal": false,
+   "symbolSize": 11.520909741209554
   },
   {
    "id": "p:W2974725236",
@@ -1296,35 +1308,47 @@
    "name": "Ultrathin NiCo-MOF Nanosheets for High-Perfor",
    "zh_title": "用于高性能超级电容器电极的超薄 NiCo-MOF 纳米片",
    "type": "paper",
-   "value": 548,
+   "value": 549,
    "year": 2019,
    "doi": "10.1021/acsaem.8b02128",
    "journal": "ACS Applied Energy Materials",
    "core_journal": true,
-   "symbolSize": 11.518039438526802
-  },
-  {
-   "id": "p:W3127767413",
-   "name": "Heteroatoms doped porous carbon derived from ",
-   "zh_title": "源自废马铃薯皮的杂原子掺杂多孔碳用于超级电容器",
-   "type": "paper",
-   "value": 213,
-   "year": 2021,
-   "doi": "10.1016/j.renene.2021.01.077",
-   "journal": "Renewable Energy",
-   "core_journal": false,
-   "symbolSize": 11.517940200912147
+   "symbolSize": 11.519198611258226
   },
   {
    "id": "p:W4213022385",
    "name": "High-performance supercapacitors fabricated w",
    "zh_title": "采用莲花花萼生物废料中提取的活性炭制成的高性能超级电容器",
    "type": "paper",
-   "value": 130,
+   "value": 131,
    "year": 2022,
    "doi": "10.1016/j.renene.2022.01.105",
    "journal": "Renewable Energy",
    "core_journal": false,
+   "symbolSize": 11.510175099101914
+  },
+  {
+   "id": "p:W4236825273",
+   "name": "Laser-Induced Graphene",
+   "zh_title": "激光诱导石墨烯",
+   "type": "paper",
+   "value": 861,
+   "year": 2018,
+   "doi": "10.1021/acs.accounts.8b00084",
+   "journal": "Accounts of Chemical Research",
+   "core_journal": true,
+   "symbolSize": 11.505410656542914
+  },
+  {
+   "id": "p:W4281261227",
+   "name": "MOF-derived NiZnCo-P nano-array for asymmetri",
+   "zh_title": "用于非对称超级电容器的 MOF 衍生 NiZnCo-P 纳米阵列",
+   "type": "paper",
+   "value": 130,
+   "year": 2022,
+   "doi": "10.1016/j.cej.2022.137108",
+   "journal": "Chemical Engineering Journal",
+   "core_journal": true,
    "symbolSize": 11.505331233628455
   },
   {
@@ -1340,40 +1364,28 @@
    "symbolSize": 11.503962285692682
   },
   {
-   "id": "p:W4236825273",
-   "name": "Laser-Induced Graphene",
-   "zh_title": "激光诱导石墨烯",
-   "type": "paper",
-   "value": 858,
-   "year": 2018,
-   "doi": "10.1021/acs.accounts.8b00084",
-   "journal": "Accounts of Chemical Research",
-   "core_journal": true,
-   "symbolSize": 11.503189973619156
-  },
-  {
-   "id": "p:W4281261227",
-   "name": "MOF-derived NiZnCo-P nano-array for asymmetri",
-   "zh_title": "用于非对称超级电容器的 MOF 衍生 NiZnCo-P 纳米阵列",
-   "type": "paper",
-   "value": 129,
-   "year": 2022,
-   "doi": "10.1016/j.cej.2022.137108",
-   "journal": "Chemical Engineering Journal",
-   "core_journal": true,
-   "symbolSize": 11.500450250050028
-  },
-  {
    "id": "p:W3200691453",
    "name": "Confinement of Zn-Mg-Al-layered double hydrox",
    "zh_title": "将 Zn-Mg-Al 层状双氢氧化物和 α-Fe2O3 纳米棒限制在中空多孔碳纳米纤维上：用于固态对称超级电容器的独立式电极",
    "type": "paper",
-   "value": 205,
+   "value": 206,
    "year": 2021,
    "doi": "10.1016/j.cej.2021.132345",
    "journal": "Chemical Engineering Journal",
    "core_journal": true,
-   "symbolSize": 11.49367192320809
+   "symbolSize": 11.496756506670145
+  },
+  {
+   "id": "p:W4399832064",
+   "name": "Ti 3 C 2 T x MXene reinforcement: a nickel–va",
+   "zh_title": "Ti 3 C 2 T x MXene 增强材料：镍钒硒化物/MXene 基多组分复合材料，作为超级电容器应用的电池型电极",
+   "type": "paper",
+   "value": 49,
+   "year": 2024,
+   "doi": "10.1039/d4dt01230e",
+   "journal": "Dalton Transactions",
+   "core_journal": false,
+   "symbolSize": 11.49182267302616
   },
   {
    "id": "p:W2953124245",
@@ -1388,15 +1400,15 @@
    "symbolSize": 11.48713581033867
   },
   {
-   "id": "p:W4399832064",
-   "name": "Ti 3 C 2 T x MXene reinforcement: a nickel–va",
-   "zh_title": "Ti 3 C 2 T x MXene 增强材料：镍钒硒化物/MXene 基多组分复合材料，作为超级电容器应用的电池型电极",
+   "id": "p:W4401252462",
+   "name": "Microdrop InkJet printed supercapacitors of g",
+   "zh_title": "用于柔性电子产品的 Microdrop 喷墨印刷石墨烯/氧化石墨烯墨水超级电容器",
    "type": "paper",
    "value": 48,
    "year": 2024,
-   "doi": "10.1039/d4dt01230e",
-   "journal": "Dalton Transactions",
-   "core_journal": false,
+   "doi": "10.1016/j.jpowsour.2024.235145",
+   "journal": "Journal of Power Sources",
+   "core_journal": true,
    "symbolSize": 11.478954250708487
   },
   {
@@ -1410,18 +1422,6 @@
    "journal": "Carbon",
    "core_journal": true,
    "symbolSize": 11.47421996820253
-  },
-  {
-   "id": "p:W4401252462",
-   "name": "Microdrop InkJet printed supercapacitors of g",
-   "zh_title": "用于柔性电子产品的 Microdrop 喷墨印刷石墨烯/氧化石墨烯墨水超级电容器",
-   "type": "paper",
-   "value": 47,
-   "year": 2024,
-   "doi": "10.1016/j.jpowsour.2024.235145",
-   "journal": "Journal of Power Sources",
-   "core_journal": true,
-   "symbolSize": 11.465820481484196
   },
   {
    "id": "p:W3000466069",
@@ -1448,6 +1448,18 @@
    "symbolSize": 11.461975571322832
   },
   {
+   "id": "p:W4391972394",
+   "name": "Integration of Polymorphic CoxSey on MXene-In",
+   "zh_title": "将多晶型 CoxSey 集成到 MXene 自模板化三维石墨烯泡沫上，通过成分和结构修改来增强超级电容器性能",
+   "type": "paper",
+   "value": 46,
+   "year": 2024,
+   "doi": "10.1021/acsaem.3c02808",
+   "journal": "ACS Applied Energy Materials",
+   "core_journal": true,
+   "symbolSize": 11.452410191639053
+  },
+  {
    "id": "p:W3018725144",
    "name": "Co-ZIF derived porous NiCo-LDH nanosheets/N d",
    "zh_title": "用于高性能超级电容器的Co-ZIF衍生多孔NiCo-LDH纳米片/氮掺杂碳泡沫",
@@ -1460,16 +1472,16 @@
    "symbolSize": 11.449874384200651
   },
   {
-   "id": "p:W4391972394",
-   "name": "Integration of Polymorphic CoxSey on MXene-In",
-   "zh_title": "将多晶型 CoxSey 集成到 MXene 自模板化三维石墨烯泡沫上，通过成分和结构修改来增强超级电容器性能",
+   "id": "p:W4410769669",
+   "name": "Sustainable synthesis of hierarchical porous ",
+   "zh_title": "通过纤维素酶水解和碳酸氢钾活化，从脱油樟叶中可持续合成分级多孔碳，用于高性能超级电容器",
    "type": "paper",
-   "value": 45,
-   "year": 2024,
-   "doi": "10.1021/acsaem.3c02808",
-   "journal": "ACS Applied Energy Materials",
-   "core_journal": true,
-   "symbolSize": 11.438711486466309
+   "value": 28,
+   "year": 2025,
+   "doi": "10.1016/j.biortech.2025.132730",
+   "journal": "Bioresource Technology",
+   "core_journal": false,
+   "symbolSize": 11.444850396918469
   },
   {
    "id": "p:W3157516635",
@@ -1484,15 +1496,15 @@
    "symbolSize": 11.428618984852944
   },
   {
-   "id": "p:W4410769669",
-   "name": "Sustainable synthesis of hierarchical porous ",
-   "zh_title": "通过纤维素酶水解和碳酸氢钾活化，从脱油樟叶中可持续合成分级多孔碳，用于高性能超级电容器",
+   "id": "p:W4407081313",
+   "name": "One-Step Laser-Guided Fabrication of 3D Self-",
+   "zh_title": "一步激光引导制造 3D 自组装石墨烯微卷",
    "type": "paper",
    "value": 27,
    "year": 2025,
-   "doi": "10.1016/j.biortech.2025.132730",
-   "journal": "Bioresource Technology",
-   "core_journal": false,
+   "doi": "10.1021/acsnano.4c17646",
+   "journal": "ACS Nano",
+   "core_journal": true,
    "symbolSize": 11.42249844596859
   },
   {
@@ -1500,24 +1512,24 @@
    "name": "3D Printing of Additive-Free 2D Ti3C2Tx (MXen",
    "zh_title": "用于制造超高能量密度微型超级电容器的无添加剂 2D Ti3C2TX (MXene) 墨水 3D 打印",
    "type": "paper",
-   "value": 466,
+   "value": 471,
    "year": 2019,
    "doi": "10.1021/acsnano.9b07325",
    "journal": "ACS Nano",
    "core_journal": true,
-   "symbolSize": 11.414998091496965
+   "symbolSize": 11.421781597996663
   },
   {
    "id": "p:W3137789900",
    "name": "Biomass-derived, multifunctional and wave-lay",
    "zh_title": "生物质衍生的多功能波层碳气凝胶用于可穿戴压力传感器、超级电容器和摩擦纳米发电机",
    "type": "paper",
-   "value": 181,
+   "value": 182,
    "year": 2021,
    "doi": "10.1016/j.nanoen.2021.105973",
    "journal": "Nano Energy",
    "core_journal": true,
-   "symbolSize": 11.414771369044775
+   "symbolSize": 11.418261598271297
   },
   {
    "id": "p:W3097831447",
@@ -1542,18 +1554,6 @@
    "journal": "Journal of Materials Science",
    "core_journal": false,
    "symbolSize": 11.40465841802147
-  },
-  {
-   "id": "p:W4407081313",
-   "name": "One-Step Laser-Guided Fabrication of 3D Self-",
-   "zh_title": "一步激光引导制造 3D 自组装石墨烯微卷",
-   "type": "paper",
-   "value": 26,
-   "year": 2025,
-   "doi": "10.1021/acsnano.4c17646",
-   "journal": "ACS Nano",
-   "core_journal": true,
-   "symbolSize": 11.399333520766515
   },
   {
    "id": "p:W3133561221",
@@ -1762,6 +1762,11 @@
    "weight": 1
   },
   {
+   "source": "p:W4407206055",
+   "target": "t:碳纤维/织物",
+   "weight": 1
+  },
+  {
    "source": "p:W4321997083",
    "target": "t:多孔碳",
    "weight": 1
@@ -1779,11 +1784,6 @@
   {
    "source": "p:W4321997083",
    "target": "t:柔性器件",
-   "weight": 1
-  },
-  {
-   "source": "p:W4407206055",
-   "target": "t:碳纤维/织物",
    "weight": 1
   },
   {
@@ -1922,11 +1922,6 @@
    "weight": 1
   },
   {
-   "source": "p:W4316467794",
-   "target": "t:碳纳米管 CNT",
-   "weight": 1
-  },
-  {
    "source": "p:W4320737504",
    "target": "t:多孔碳",
    "weight": 1
@@ -1949,6 +1944,11 @@
   {
    "source": "p:W4320737504",
    "target": "t:非对称器件",
+   "weight": 1
+  },
+  {
+   "source": "p:W4316467794",
+   "target": "t:碳纳米管 CNT",
    "weight": 1
   },
   {
@@ -2002,16 +2002,6 @@
    "weight": 1
   },
   {
-   "source": "p:W4411228248",
-   "target": "t:可穿戴",
-   "weight": 1
-  },
-  {
-   "source": "p:W3006269673",
-   "target": "t:生物质碳",
-   "weight": 1
-  },
-  {
    "source": "p:W7140441203",
    "target": "t:石墨烯",
    "weight": 1
@@ -2044,6 +2034,16 @@
   {
    "source": "p:W7140441203",
    "target": "t:柔性器件",
+   "weight": 1
+  },
+  {
+   "source": "p:W3006269673",
+   "target": "t:生物质碳",
+   "weight": 1
+  },
+  {
+   "source": "p:W4411228248",
+   "target": "t:可穿戴",
    "weight": 1
   },
   {
@@ -2207,31 +2207,6 @@
    "weight": 1
   },
   {
-   "source": "p:W4280511089",
-   "target": "t:水热/溶剂热",
-   "weight": 1
-  },
-  {
-   "source": "p:W4280511089",
-   "target": "t:比电容",
-   "weight": 1
-  },
-  {
-   "source": "p:W4280511089",
-   "target": "t:能量密度",
-   "weight": 1
-  },
-  {
-   "source": "p:W4280511089",
-   "target": "t:倍率性能",
-   "weight": 1
-  },
-  {
-   "source": "p:W4280511089",
-   "target": "t:循环稳定性",
-   "weight": 1
-  },
-  {
    "source": "p:W4210666724",
    "target": "t:石墨烯",
    "weight": 1
@@ -2273,6 +2248,31 @@
   },
   {
    "source": "p:W3110234190",
+   "target": "t:循环稳定性",
+   "weight": 1
+  },
+  {
+   "source": "p:W4280511089",
+   "target": "t:水热/溶剂热",
+   "weight": 1
+  },
+  {
+   "source": "p:W4280511089",
+   "target": "t:比电容",
+   "weight": 1
+  },
+  {
+   "source": "p:W4280511089",
+   "target": "t:能量密度",
+   "weight": 1
+  },
+  {
+   "source": "p:W4280511089",
+   "target": "t:倍率性能",
+   "weight": 1
+  },
+  {
+   "source": "p:W4280511089",
    "target": "t:循环稳定性",
    "weight": 1
   },
@@ -2337,11 +2337,6 @@
    "weight": 1
   },
   {
-   "source": "p:W4308116012",
-   "target": "t:功率密度",
-   "weight": 1
-  },
-  {
    "source": "p:W2973069917",
    "target": "t:石墨烯",
    "weight": 1
@@ -2359,6 +2354,11 @@
   {
    "source": "p:W2973069917",
    "target": "t:倍率性能",
+   "weight": 1
+  },
+  {
+   "source": "p:W4308116012",
+   "target": "t:功率密度",
    "weight": 1
   },
   {
@@ -2384,11 +2384,6 @@
   {
    "source": "p:W4413107780",
    "target": "t:可穿戴",
-   "weight": 1
-  },
-  {
-   "source": "p:W2965636877",
-   "target": "t:MOF 衍生碳",
    "weight": 1
   },
   {
@@ -2419,6 +2414,41 @@
   {
    "source": "p:W3017409572",
    "target": "t:柔性器件",
+   "weight": 1
+  },
+  {
+   "source": "p:W2965636877",
+   "target": "t:MOF 衍生碳",
+   "weight": 1
+  },
+  {
+   "source": "p:W4414354285",
+   "target": "t:碳纳米管 CNT",
+   "weight": 1
+  },
+  {
+   "source": "p:W4414354285",
+   "target": "t:水热/溶剂热",
+   "weight": 1
+  },
+  {
+   "source": "p:W4414354285",
+   "target": "t:能量密度",
+   "weight": 1
+  },
+  {
+   "source": "p:W4414354285",
+   "target": "t:功率密度",
+   "weight": 1
+  },
+  {
+   "source": "p:W4414354285",
+   "target": "t:循环稳定性",
+   "weight": 1
+  },
+  {
+   "source": "p:W4414354285",
+   "target": "t:非对称器件",
    "weight": 1
   },
   {
@@ -2457,33 +2487,8 @@
    "weight": 1
   },
   {
-   "source": "p:W4414354285",
-   "target": "t:碳纳米管 CNT",
-   "weight": 1
-  },
-  {
-   "source": "p:W4414354285",
-   "target": "t:水热/溶剂热",
-   "weight": 1
-  },
-  {
-   "source": "p:W4414354285",
-   "target": "t:能量密度",
-   "weight": 1
-  },
-  {
-   "source": "p:W4414354285",
-   "target": "t:功率密度",
-   "weight": 1
-  },
-  {
-   "source": "p:W4414354285",
-   "target": "t:循环稳定性",
-   "weight": 1
-  },
-  {
-   "source": "p:W4414354285",
-   "target": "t:非对称器件",
+   "source": "p:W3127767413",
+   "target": "t:多孔碳",
    "weight": 1
   },
   {
@@ -2537,23 +2542,8 @@
    "weight": 1
   },
   {
-   "source": "p:W3127767413",
-   "target": "t:多孔碳",
-   "weight": 1
-  },
-  {
    "source": "p:W4213022385",
    "target": "t:活性炭 AC",
-   "weight": 1
-  },
-  {
-   "source": "p:W2923123397",
-   "target": "t:多孔碳",
-   "weight": 1
-  },
-  {
-   "source": "p:W2923123397",
-   "target": "t:生物质碳",
    "weight": 1
   },
   {
@@ -2582,6 +2572,16 @@
    "weight": 1
   },
   {
+   "source": "p:W2923123397",
+   "target": "t:多孔碳",
+   "weight": 1
+  },
+  {
+   "source": "p:W2923123397",
+   "target": "t:生物质碳",
+   "weight": 1
+  },
+  {
    "source": "p:W3200691453",
    "target": "t:多孔碳",
    "weight": 1
@@ -2594,21 +2594,6 @@
   {
    "source": "p:W3200691453",
    "target": "t:固态电解质",
-   "weight": 1
-  },
-  {
-   "source": "p:W2953124245",
-   "target": "t:石墨烯",
-   "weight": 1
-  },
-  {
-   "source": "p:W2953124245",
-   "target": "t:氧化石墨烯 GO/rGO",
-   "weight": 1
-  },
-  {
-   "source": "p:W2953124245",
-   "target": "t:倍率性能",
    "weight": 1
   },
   {
@@ -2637,8 +2622,18 @@
    "weight": 1
   },
   {
-   "source": "p:W3040759955",
-   "target": "t:多孔碳",
+   "source": "p:W2953124245",
+   "target": "t:石墨烯",
+   "weight": 1
+  },
+  {
+   "source": "p:W2953124245",
+   "target": "t:氧化石墨烯 GO/rGO",
+   "weight": 1
+  },
+  {
+   "source": "p:W2953124245",
+   "target": "t:倍率性能",
    "weight": 1
   },
   {
@@ -2654,6 +2649,11 @@
   {
    "source": "p:W4401252462",
    "target": "t:柔性器件",
+   "weight": 1
+  },
+  {
+   "source": "p:W3040759955",
+   "target": "t:多孔碳",
    "weight": 1
   },
   {
@@ -2687,11 +2687,6 @@
    "weight": 1
   },
   {
-   "source": "p:W3018725144",
-   "target": "t:泡沫碳",
-   "weight": 1
-  },
-  {
    "source": "p:W4391972394",
    "target": "t:石墨烯",
    "weight": 1
@@ -2709,6 +2704,16 @@
   {
    "source": "p:W4391972394",
    "target": "t:水热/溶剂热",
+   "weight": 1
+  },
+  {
+   "source": "p:W3018725144",
+   "target": "t:泡沫碳",
+   "weight": 1
+  },
+  {
+   "source": "p:W4410769669",
+   "target": "t:多孔碳",
    "weight": 1
   },
   {
@@ -2742,8 +2747,28 @@
    "weight": 1
   },
   {
-   "source": "p:W4410769669",
-   "target": "t:多孔碳",
+   "source": "p:W4407081313",
+   "target": "t:石墨烯",
+   "weight": 1
+  },
+  {
+   "source": "p:W4407081313",
+   "target": "t:泡沫碳",
+   "weight": 1
+  },
+  {
+   "source": "p:W4407081313",
+   "target": "t:自组装",
+   "weight": 1
+  },
+  {
+   "source": "p:W4407081313",
+   "target": "t:激光加工",
+   "weight": 1
+  },
+  {
+   "source": "p:W4407081313",
+   "target": "t:非对称器件",
    "weight": 1
   },
   {
@@ -2779,31 +2804,6 @@
   {
    "source": "p:W3137789900",
    "target": "t:可穿戴",
-   "weight": 1
-  },
-  {
-   "source": "p:W4407081313",
-   "target": "t:石墨烯",
-   "weight": 1
-  },
-  {
-   "source": "p:W4407081313",
-   "target": "t:泡沫碳",
-   "weight": 1
-  },
-  {
-   "source": "p:W4407081313",
-   "target": "t:自组装",
-   "weight": 1
-  },
-  {
-   "source": "p:W4407081313",
-   "target": "t:激光加工",
-   "weight": 1
-  },
-  {
-   "source": "p:W4407081313",
-   "target": "t:非对称器件",
    "weight": 1
   },
   {
@@ -2837,6 +2837,46 @@
    "weight": 1
   },
   {
+   "source": "t:化学活化",
+   "target": "t:石墨烯",
+   "weight": 6
+  },
+  {
+   "source": "t:化学活化",
+   "target": "t:比电容",
+   "weight": 27
+  },
+  {
+   "source": "t:化学活化",
+   "target": "t:能量密度",
+   "weight": 17
+  },
+  {
+   "source": "t:化学活化",
+   "target": "t:多孔碳",
+   "weight": 33
+  },
+  {
+   "source": "t:比电容",
+   "target": "t:石墨烯",
+   "weight": 144
+  },
+  {
+   "source": "t:石墨烯",
+   "target": "t:能量密度",
+   "weight": 149
+  },
+  {
+   "source": "t:多孔碳",
+   "target": "t:石墨烯",
+   "weight": 52
+  },
+  {
+   "source": "t:比电容",
+   "target": "t:能量密度",
+   "weight": 229
+  },
+  {
    "source": "t:多孔碳",
    "target": "t:比电容",
    "weight": 125
@@ -2847,59 +2887,9 @@
    "weight": 115
   },
   {
-   "source": "t:多孔碳",
-   "target": "t:石墨烯",
-   "weight": 52
-  },
-  {
-   "source": "t:化学活化",
-   "target": "t:多孔碳",
-   "weight": 33
-  },
-  {
-   "source": "t:比电容",
-   "target": "t:能量密度",
-   "weight": 227
-  },
-  {
-   "source": "t:比电容",
-   "target": "t:石墨烯",
-   "weight": 144
-  },
-  {
-   "source": "t:化学活化",
-   "target": "t:比电容",
-   "weight": 27
-  },
-  {
-   "source": "t:石墨烯",
-   "target": "t:能量密度",
-   "weight": 149
-  },
-  {
-   "source": "t:化学活化",
-   "target": "t:能量密度",
-   "weight": 17
-  },
-  {
-   "source": "t:化学活化",
-   "target": "t:石墨烯",
-   "weight": 6
-  },
-  {
    "source": "t:柔性器件",
    "target": "t:石墨烯",
    "weight": 163
-  },
-  {
-   "source": "t:激光加工",
-   "target": "t:石墨烯",
-   "weight": 24
-  },
-  {
-   "source": "t:活性炭 AC",
-   "target": "t:石墨烯",
-   "weight": 39
   },
   {
    "source": "t:柔性器件",
@@ -2912,19 +2902,24 @@
    "weight": 29
   },
   {
-   "source": "t:石墨烯",
-   "target": "t:自组装",
-   "weight": 32
+   "source": "t:激光加工",
+   "target": "t:石墨烯",
+   "weight": 24
   },
   {
-   "source": "t:比电容",
-   "target": "t:自组装",
-   "weight": 15
+   "source": "t:活性炭 AC",
+   "target": "t:石墨烯",
+   "weight": 39
   },
   {
    "source": "t:水热/溶剂热",
    "target": "t:自组装",
    "weight": 10
+  },
+  {
+   "source": "t:比电容",
+   "target": "t:水热/溶剂热",
+   "weight": 92
   },
   {
    "source": "t:水热/溶剂热",
@@ -2933,8 +2928,13 @@
   },
   {
    "source": "t:比电容",
-   "target": "t:水热/溶剂热",
-   "weight": 91
+   "target": "t:自组装",
+   "weight": 15
+  },
+  {
+   "source": "t:石墨烯",
+   "target": "t:自组装",
+   "weight": 32
   },
   {
    "source": "t:多孔碳",
@@ -2944,12 +2944,77 @@
   {
    "source": "t:能量密度",
    "target": "t:非对称器件",
-   "weight": 175
+   "weight": 177
+  },
+  {
+   "source": "t:倍率性能",
+   "target": "t:非对称器件",
+   "weight": 58
+  },
+  {
+   "source": "t:石墨烯",
+   "target": "t:非对称器件",
+   "weight": 86
+  },
+  {
+   "source": "t:活性炭 AC",
+   "target": "t:非对称器件",
+   "weight": 82
+  },
+  {
+   "source": "t:比电容",
+   "target": "t:非对称器件",
+   "weight": 135
   },
   {
    "source": "t:碳纤维/织物",
    "target": "t:非对称器件",
    "weight": 61
+  },
+  {
+   "source": "t:倍率性能",
+   "target": "t:石墨烯",
+   "weight": 93
+  },
+  {
+   "source": "t:倍率性能",
+   "target": "t:活性炭 AC",
+   "weight": 33
+  },
+  {
+   "source": "t:倍率性能",
+   "target": "t:比电容",
+   "weight": 123
+  },
+  {
+   "source": "t:倍率性能",
+   "target": "t:能量密度",
+   "weight": 104
+  },
+  {
+   "source": "t:倍率性能",
+   "target": "t:碳纤维/织物",
+   "weight": 28
+  },
+  {
+   "source": "t:石墨烯",
+   "target": "t:碳纤维/织物",
+   "weight": 39
+  },
+  {
+   "source": "t:比电容",
+   "target": "t:活性炭 AC",
+   "weight": 90
+  },
+  {
+   "source": "t:活性炭 AC",
+   "target": "t:能量密度",
+   "weight": 88
+  },
+  {
+   "source": "t:活性炭 AC",
+   "target": "t:碳纤维/织物",
+   "weight": 25
   },
   {
    "source": "t:比电容",
@@ -2962,69 +3027,34 @@
    "weight": 72
   },
   {
-   "source": "t:活性炭 AC",
-   "target": "t:碳纤维/织物",
-   "weight": 25
-  },
-  {
-   "source": "t:石墨烯",
-   "target": "t:碳纤维/织物",
-   "weight": 39
+   "source": "t:倍率性能",
+   "target": "t:循环稳定性",
+   "weight": 118
   },
   {
    "source": "t:倍率性能",
-   "target": "t:碳纤维/织物",
-   "weight": 28
-  },
-  {
-   "source": "t:比电容",
-   "target": "t:非对称器件",
-   "weight": 133
-  },
-  {
-   "source": "t:活性炭 AC",
-   "target": "t:非对称器件",
-   "weight": 82
-  },
-  {
-   "source": "t:石墨烯",
-   "target": "t:非对称器件",
-   "weight": 86
+   "target": "t:氧化石墨烯 GO/rGO",
+   "weight": 50
   },
   {
    "source": "t:倍率性能",
-   "target": "t:非对称器件",
-   "weight": 58
+   "target": "t:柔性器件",
+   "weight": 53
   },
   {
-   "source": "t:比电容",
-   "target": "t:活性炭 AC",
-   "weight": 90
-  },
-  {
-   "source": "t:倍率性能",
-   "target": "t:比电容",
-   "weight": 123
-  },
-  {
-   "source": "t:活性炭 AC",
-   "target": "t:能量密度",
-   "weight": 88
-  },
-  {
-   "source": "t:倍率性能",
-   "target": "t:能量密度",
-   "weight": 104
-  },
-  {
-   "source": "t:倍率性能",
-   "target": "t:活性炭 AC",
-   "weight": 33
-  },
-  {
-   "source": "t:倍率性能",
+   "source": "t:循环稳定性",
    "target": "t:石墨烯",
-   "weight": 93
+   "weight": 113
+  },
+  {
+   "source": "t:循环稳定性",
+   "target": "t:能量密度",
+   "weight": 204
+  },
+  {
+   "source": "t:循环稳定性",
+   "target": "t:氧化石墨烯 GO/rGO",
+   "weight": 51
   },
   {
    "source": "t:循环稳定性",
@@ -3032,24 +3062,14 @@
    "weight": 110
   },
   {
-   "source": "t:循环稳定性",
-   "target": "t:能量密度",
-   "weight": 203
-  },
-  {
-   "source": "t:循环稳定性",
-   "target": "t:氧化石墨烯 GO/rGO",
-   "weight": 50
-  },
-  {
-   "source": "t:循环稳定性",
+   "source": "t:氧化石墨烯 GO/rGO",
    "target": "t:石墨烯",
-   "weight": 112
+   "weight": 166
   },
   {
-   "source": "t:倍率性能",
-   "target": "t:循环稳定性",
-   "weight": 118
+   "source": "t:氧化石墨烯 GO/rGO",
+   "target": "t:能量密度",
+   "weight": 59
   },
   {
    "source": "t:柔性器件",
@@ -3062,64 +3082,9 @@
    "weight": 57
   },
   {
-   "source": "t:倍率性能",
-   "target": "t:柔性器件",
-   "weight": 53
-  },
-  {
-   "source": "t:氧化石墨烯 GO/rGO",
-   "target": "t:能量密度",
-   "weight": 59
-  },
-  {
-   "source": "t:氧化石墨烯 GO/rGO",
-   "target": "t:石墨烯",
-   "weight": 165
-  },
-  {
-   "source": "t:倍率性能",
-   "target": "t:氧化石墨烯 GO/rGO",
-   "weight": 50
-  },
-  {
-   "source": "t:碳化",
-   "target": "t:碳纤维/织物",
-   "weight": 29
-  },
-  {
-   "source": "t:功率密度",
-   "target": "t:碳纤维/织物",
-   "weight": 57
-  },
-  {
-   "source": "t:循环稳定性",
-   "target": "t:碳纤维/织物",
-   "weight": 61
-  },
-  {
-   "source": "t:多孔碳",
-   "target": "t:碳纤维/织物",
-   "weight": 33
-  },
-  {
-   "source": "t:杂原子掺杂",
-   "target": "t:碳纤维/织物",
-   "weight": 28
-  },
-  {
-   "source": "t:功率密度",
-   "target": "t:碳化",
-   "weight": 42
-  },
-  {
    "source": "t:循环稳定性",
    "target": "t:碳化",
-   "weight": 64
-  },
-  {
-   "source": "t:多孔碳",
-   "target": "t:碳化",
-   "weight": 105
+   "weight": 65
   },
   {
    "source": "t:比电容",
@@ -3129,32 +3094,22 @@
   {
    "source": "t:杂原子掺杂",
    "target": "t:碳化",
-   "weight": 54
+   "weight": 55
+  },
+  {
+   "source": "t:碳化",
+   "target": "t:碳纤维/织物",
+   "weight": 29
   },
   {
    "source": "t:功率密度",
-   "target": "t:循环稳定性",
-   "weight": 151
-  },
-  {
-   "source": "t:功率密度",
-   "target": "t:多孔碳",
-   "weight": 70
-  },
-  {
-   "source": "t:功率密度",
-   "target": "t:比电容",
-   "weight": 178
-  },
-  {
-   "source": "t:功率密度",
-   "target": "t:杂原子掺杂",
-   "weight": 51
+   "target": "t:碳化",
+   "weight": 42
   },
   {
    "source": "t:多孔碳",
-   "target": "t:循环稳定性",
-   "weight": 93
+   "target": "t:碳化",
+   "weight": 105
   },
   {
    "source": "t:循环稳定性",
@@ -3164,12 +3119,22 @@
   {
    "source": "t:循环稳定性",
    "target": "t:杂原子掺杂",
-   "weight": 59
+   "weight": 60
+  },
+  {
+   "source": "t:循环稳定性",
+   "target": "t:碳纤维/织物",
+   "weight": 61
+  },
+  {
+   "source": "t:功率密度",
+   "target": "t:循环稳定性",
+   "weight": 151
   },
   {
    "source": "t:多孔碳",
-   "target": "t:杂原子掺杂",
-   "weight": 105
+   "target": "t:循环稳定性",
+   "weight": 93
   },
   {
    "source": "t:杂原子掺杂",
@@ -3177,19 +3142,44 @@
    "weight": 71
   },
   {
-   "source": "t:CVD 生长",
-   "target": "t:泡沫碳",
-   "weight": 5
-  },
-  {
-   "source": "t:CVD 生长",
-   "target": "t:循环稳定性",
-   "weight": 5
-  },
-  {
-   "source": "t:CVD 生长",
+   "source": "t:功率密度",
    "target": "t:比电容",
-   "weight": 6
+   "weight": 179
+  },
+  {
+   "source": "t:杂原子掺杂",
+   "target": "t:碳纤维/织物",
+   "weight": 28
+  },
+  {
+   "source": "t:功率密度",
+   "target": "t:杂原子掺杂",
+   "weight": 51
+  },
+  {
+   "source": "t:多孔碳",
+   "target": "t:杂原子掺杂",
+   "weight": 107
+  },
+  {
+   "source": "t:功率密度",
+   "target": "t:碳纤维/织物",
+   "weight": 57
+  },
+  {
+   "source": "t:多孔碳",
+   "target": "t:碳纤维/织物",
+   "weight": 33
+  },
+  {
+   "source": "t:功率密度",
+   "target": "t:多孔碳",
+   "weight": 70
+  },
+  {
+   "source": "t:泡沫碳",
+   "target": "t:石墨烯",
+   "weight": 46
   },
   {
    "source": "t:CVD 生长",
@@ -3202,14 +3192,24 @@
    "weight": 10
   },
   {
+   "source": "t:循环稳定性",
+   "target": "t:水热/溶剂热",
+   "weight": 75
+  },
+  {
+   "source": "t:CVD 生长",
+   "target": "t:循环稳定性",
+   "weight": 6
+  },
+  {
    "source": "t:比电容",
    "target": "t:泡沫碳",
    "weight": 15
   },
   {
-   "source": "t:泡沫碳",
-   "target": "t:石墨烯",
-   "weight": 46
+   "source": "t:CVD 生长",
+   "target": "t:比电容",
+   "weight": 6
   },
   {
    "source": "t:水热/溶剂热",
@@ -3217,9 +3217,49 @@
    "weight": 8
   },
   {
-   "source": "t:循环稳定性",
-   "target": "t:水热/溶剂热",
-   "weight": 75
+   "source": "t:CVD 生长",
+   "target": "t:泡沫碳",
+   "weight": 5
+  },
+  {
+   "source": "t:模板法",
+   "target": "t:石墨烯",
+   "weight": 24
+  },
+  {
+   "source": "t:石墨烯",
+   "target": "t:碳纳米管 CNT",
+   "weight": 86
+  },
+  {
+   "source": "t:模板法",
+   "target": "t:活性炭 AC",
+   "weight": 9
+  },
+  {
+   "source": "t:活性炭 AC",
+   "target": "t:碳纳米管 CNT",
+   "weight": 26
+  },
+  {
+   "source": "t:多孔碳",
+   "target": "t:活性炭 AC",
+   "weight": 36
+  },
+  {
+   "source": "t:模板法",
+   "target": "t:能量密度",
+   "weight": 28
+  },
+  {
+   "source": "t:碳纳米管 CNT",
+   "target": "t:能量密度",
+   "weight": 80
+  },
+  {
+   "source": "t:模板法",
+   "target": "t:碳纳米管 CNT",
+   "weight": 10
   },
   {
    "source": "t:多孔碳",
@@ -3228,48 +3268,13 @@
   },
   {
    "source": "t:多孔碳",
-   "target": "t:活性炭 AC",
-   "weight": 36
-  },
-  {
-   "source": "t:多孔碳",
    "target": "t:碳纳米管 CNT",
    "weight": 31
   },
   {
-   "source": "t:模板法",
+   "source": "t:功率密度",
    "target": "t:能量密度",
-   "weight": 28
-  },
-  {
-   "source": "t:模板法",
-   "target": "t:活性炭 AC",
-   "weight": 9
-  },
-  {
-   "source": "t:模板法",
-   "target": "t:石墨烯",
-   "weight": 24
-  },
-  {
-   "source": "t:模板法",
-   "target": "t:碳纳米管 CNT",
-   "weight": 10
-  },
-  {
-   "source": "t:碳纳米管 CNT",
-   "target": "t:能量密度",
-   "weight": 78
-  },
-  {
-   "source": "t:活性炭 AC",
-   "target": "t:碳纳米管 CNT",
-   "weight": 26
-  },
-  {
-   "source": "t:石墨烯",
-   "target": "t:碳纳米管 CNT",
-   "weight": 85
+   "weight": 248
   },
   {
    "source": "t:功率密度",
@@ -3277,9 +3282,14 @@
    "weight": 97
   },
   {
-   "source": "t:功率密度",
+   "source": "t:杂原子掺杂",
+   "target": "t:生物质碳",
+   "weight": 34
+  },
+  {
+   "source": "t:杂原子掺杂",
    "target": "t:能量密度",
-   "weight": 247
+   "weight": 75
   },
   {
    "source": "t:多孔碳",
@@ -3292,16 +3302,6 @@
    "weight": 36
   },
   {
-   "source": "t:杂原子掺杂",
-   "target": "t:生物质碳",
-   "weight": 34
-  },
-  {
-   "source": "t:杂原子掺杂",
-   "target": "t:能量密度",
-   "weight": 74
-  },
-  {
    "source": "t:柔性器件",
    "target": "t:碳纳米管 CNT",
    "weight": 91
@@ -3312,14 +3312,14 @@
    "weight": 118
   },
   {
-   "source": "t:循环稳定性",
-   "target": "t:碳纳米管 CNT",
-   "weight": 65
-  },
-  {
    "source": "t:倍率性能",
    "target": "t:碳纳米管 CNT",
    "weight": 29
+  },
+  {
+   "source": "t:循环稳定性",
+   "target": "t:碳纳米管 CNT",
+   "weight": 66
   },
   {
    "source": "t:循环稳定性",
@@ -3332,14 +3332,14 @@
    "weight": 28
   },
   {
-   "source": "t:功率密度",
+   "source": "t:循环稳定性",
    "target": "t:非对称器件",
-   "weight": 119
+   "weight": 121
   },
   {
    "source": "t:功率密度",
-   "target": "t:活性炭 AC",
-   "weight": 63
+   "target": "t:非对称器件",
+   "weight": 120
   },
   {
    "source": "t:倍率性能",
@@ -3348,13 +3348,13 @@
   },
   {
    "source": "t:循环稳定性",
-   "target": "t:非对称器件",
-   "weight": 121
-  },
-  {
-   "source": "t:循环稳定性",
    "target": "t:活性炭 AC",
    "weight": 81
+  },
+  {
+   "source": "t:功率密度",
+   "target": "t:活性炭 AC",
+   "weight": 63
   },
   {
    "source": "t:固态电解质",
@@ -3362,29 +3362,9 @@
    "weight": 37
   },
   {
-   "source": "t:固态电解质",
-   "target": "t:柔性器件",
-   "weight": 88
-  },
-  {
-   "source": "t:固态电解质",
-   "target": "t:能量密度",
-   "weight": 56
-  },
-  {
-   "source": "t:固态电解质",
-   "target": "t:石墨烯",
-   "weight": 60
-  },
-  {
-   "source": "t:固态电解质",
-   "target": "t:碳纳米管 CNT",
-   "weight": 26
-  },
-  {
    "source": "t:可穿戴",
-   "target": "t:固态电解质",
-   "weight": 24
+   "target": "t:非对称器件",
+   "weight": 19
   },
   {
    "source": "t:柔性器件",
@@ -3394,22 +3374,12 @@
   {
    "source": "t:碳纳米管 CNT",
    "target": "t:非对称器件",
-   "weight": 50
+   "weight": 51
   },
   {
-   "source": "t:可穿戴",
-   "target": "t:非对称器件",
-   "weight": 19
-  },
-  {
-   "source": "t:可穿戴",
-   "target": "t:柔性器件",
-   "weight": 92
-  },
-  {
-   "source": "t:可穿戴",
-   "target": "t:能量密度",
-   "weight": 57
+   "source": "t:固态电解质",
+   "target": "t:石墨烯",
+   "weight": 60
   },
   {
    "source": "t:可穿戴",
@@ -3418,13 +3388,43 @@
   },
   {
    "source": "t:可穿戴",
+   "target": "t:固态电解质",
+   "weight": 24
+  },
+  {
+   "source": "t:固态电解质",
+   "target": "t:能量密度",
+   "weight": 56
+  },
+  {
+   "source": "t:固态电解质",
+   "target": "t:柔性器件",
+   "weight": 88
+  },
+  {
+   "source": "t:固态电解质",
+   "target": "t:碳纳米管 CNT",
+   "weight": 26
+  },
+  {
+   "source": "t:可穿戴",
+   "target": "t:能量密度",
+   "weight": 57
+  },
+  {
+   "source": "t:可穿戴",
+   "target": "t:柔性器件",
+   "weight": 92
+  },
+  {
+   "source": "t:可穿戴",
    "target": "t:碳纳米管 CNT",
    "weight": 29
   },
   {
    "source": "t:倍率性能",
-   "target": "t:多孔碳",
-   "weight": 64
+   "target": "t:杂原子掺杂",
+   "weight": 35
   },
   {
    "source": "t:化学活化",
@@ -3433,8 +3433,8 @@
   },
   {
    "source": "t:倍率性能",
-   "target": "t:杂原子掺杂",
-   "weight": 35
+   "target": "t:多孔碳",
+   "weight": 64
   },
   {
    "source": "t:倍率性能",
@@ -3454,27 +3454,7 @@
   {
    "source": "t:比电容",
    "target": "t:碳纳米管 CNT",
-   "weight": 81
-  },
-  {
-   "source": "t:柔性器件",
-   "target": "t:碳纤维/织物",
-   "weight": 114
-  },
-  {
-   "source": "t:碳纤维/织物",
-   "target": "t:面电容",
-   "weight": 18
-  },
-  {
-   "source": "t:循环稳定性",
-   "target": "t:面电容",
-   "weight": 29
-  },
-  {
-   "source": "t:柔性器件",
-   "target": "t:面电容",
-   "weight": 39
+   "weight": 82
   },
   {
    "source": "t:倍率性能",
@@ -3482,19 +3462,29 @@
    "weight": 22
   },
   {
+   "source": "t:循环稳定性",
+   "target": "t:面电容",
+   "weight": 29
+  },
+  {
+   "source": "t:碳纤维/织物",
+   "target": "t:面电容",
+   "weight": 18
+  },
+  {
+   "source": "t:柔性器件",
+   "target": "t:面电容",
+   "weight": 39
+  },
+  {
+   "source": "t:柔性器件",
+   "target": "t:碳纤维/织物",
+   "weight": 114
+  },
+  {
    "source": "t:模板法",
    "target": "t:比电容",
    "weight": 30
-  },
-  {
-   "source": "t:功率密度",
-   "target": "t:柔性器件",
-   "weight": 80
-  },
-  {
-   "source": "t:功率密度",
-   "target": "t:面电容",
-   "weight": 26
   },
   {
    "source": "t:能量密度",
@@ -3502,9 +3492,14 @@
    "weight": 48
   },
   {
-   "source": "t:MOF 衍生碳",
-   "target": "t:多孔碳",
-   "weight": 10
+   "source": "t:功率密度",
+   "target": "t:面电容",
+   "weight": 26
+  },
+  {
+   "source": "t:功率密度",
+   "target": "t:柔性器件",
+   "weight": 80
   },
   {
    "source": "t:MOF 衍生碳",
@@ -3517,14 +3512,9 @@
    "weight": 7
   },
   {
-   "source": "t:多孔碳",
-   "target": "t:柔性器件",
-   "weight": 46
-  },
-  {
-   "source": "t:多孔碳",
-   "target": "t:氧化石墨烯 GO/rGO",
-   "weight": 15
+   "source": "t:MOF 衍生碳",
+   "target": "t:多孔碳",
+   "weight": 10
   },
   {
    "source": "t:比电容",
@@ -3532,9 +3522,14 @@
    "weight": 69
   },
   {
-   "source": "t:功率密度",
-   "target": "t:碳纳米管 CNT",
-   "weight": 47
+   "source": "t:多孔碳",
+   "target": "t:氧化石墨烯 GO/rGO",
+   "weight": 15
+  },
+  {
+   "source": "t:多孔碳",
+   "target": "t:柔性器件",
+   "weight": 46
   },
   {
    "source": "t:非对称器件",
@@ -3542,19 +3537,29 @@
    "weight": 23
   },
   {
-   "source": "t:比电容",
-   "target": "t:面电容",
-   "weight": 17
-  },
-  {
    "source": "t:活性炭 AC",
    "target": "t:面电容",
    "weight": 8
   },
   {
+   "source": "t:比电容",
+   "target": "t:面电容",
+   "weight": 17
+  },
+  {
    "source": "t:碳纳米管 CNT",
    "target": "t:面电容",
    "weight": 17
+  },
+  {
+   "source": "t:功率密度",
+   "target": "t:碳纳米管 CNT",
+   "weight": 47
+  },
+  {
+   "source": "t:泡沫碳",
+   "target": "t:激光加工",
+   "weight": 6
   },
   {
    "source": "t:功率密度",
@@ -3568,13 +3573,13 @@
   },
   {
    "source": "t:泡沫碳",
-   "target": "t:激光加工",
-   "weight": 6
+   "target": "t:非对称器件",
+   "weight": 14
   },
   {
    "source": "t:泡沫碳",
-   "target": "t:非对称器件",
-   "weight": 14
+   "target": "t:能量密度",
+   "weight": 11
   },
   {
    "source": "t:柔性器件",
@@ -3587,19 +3592,14 @@
    "weight": 8
   },
   {
-   "source": "t:泡沫碳",
-   "target": "t:能量密度",
-   "weight": 11
+   "source": "t:比电容",
+   "target": "t:焊接/交联",
+   "weight": 7
   },
   {
    "source": "t:焊接/交联",
    "target": "t:石墨烯",
    "weight": 9
-  },
-  {
-   "source": "t:比电容",
-   "target": "t:焊接/交联",
-   "weight": 7
   },
   {
    "source": "t:氧化石墨烯 GO/rGO",
@@ -3627,34 +3627,24 @@
    "weight": 24
   },
   {
-   "source": "t:固态电解质",
-   "target": "t:碳化",
-   "weight": 11
-  },
-  {
-   "source": "t:固态电解质",
-   "target": "t:碳气凝胶",
-   "weight": 6
-  },
-  {
-   "source": "t:固态电解质",
-   "target": "t:多孔碳",
-   "weight": 26
-  },
-  {
    "source": "t:碳化",
    "target": "t:碳气凝胶",
    "weight": 15
   },
   {
    "source": "t:化学活化",
-   "target": "t:碳化",
-   "weight": 19
+   "target": "t:碳气凝胶",
+   "weight": 5
   },
   {
    "source": "t:循环稳定性",
    "target": "t:碳气凝胶",
    "weight": 15
+  },
+  {
+   "source": "t:固态电解质",
+   "target": "t:碳气凝胶",
+   "weight": 6
   },
   {
    "source": "t:比电容",
@@ -3663,13 +3653,23 @@
   },
   {
    "source": "t:化学活化",
-   "target": "t:碳气凝胶",
-   "weight": 5
+   "target": "t:碳化",
+   "weight": 19
+  },
+  {
+   "source": "t:固态电解质",
+   "target": "t:碳化",
+   "weight": 11
   },
   {
    "source": "t:化学活化",
    "target": "t:循环稳定性",
    "weight": 20
+  },
+  {
+   "source": "t:固态电解质",
+   "target": "t:多孔碳",
+   "weight": 26
   },
   {
    "source": "t:杂原子掺杂",
@@ -3682,8 +3682,23 @@
    "weight": 8
   },
   {
+   "source": "t:柔性器件",
+   "target": "t:碳气凝胶",
+   "weight": 6
+  },
+  {
+   "source": "t:模板法",
+   "target": "t:碳气凝胶",
+   "weight": 9
+  },
+  {
    "source": "t:循环稳定性",
    "target": "t:生物质碳",
+   "weight": 29
+  },
+  {
+   "source": "t:循环稳定性",
+   "target": "t:模板法",
    "weight": 29
   },
   {
@@ -3698,33 +3713,18 @@
   },
   {
    "source": "t:柔性器件",
-   "target": "t:碳气凝胶",
-   "weight": 6
+   "target": "t:模板法",
+   "weight": 12
   },
   {
    "source": "t:模板法",
-   "target": "t:碳气凝胶",
-   "weight": 9
-  },
-  {
-   "source": "t:循环稳定性",
-   "target": "t:模板法",
-   "weight": 29
-  },
-  {
-   "source": "t:柔性器件",
-   "target": "t:模板法",
-   "weight": 12
+   "target": "t:自组装",
+   "weight": 6
   },
   {
    "source": "t:多孔碳",
    "target": "t:自组装",
    "weight": 10
-  },
-  {
-   "source": "t:模板法",
-   "target": "t:自组装",
-   "weight": 6
   },
   {
    "source": "t:氧化石墨烯 GO/rGO",
@@ -3735,6 +3735,11 @@
    "source": "t:倍率性能",
    "target": "t:自组装",
    "weight": 12
+  },
+  {
+   "source": "t:倍率性能",
+   "target": "t:碳化",
+   "weight": 35
   },
   {
    "source": "t:活性炭 AC",
@@ -3748,13 +3753,13 @@
   },
   {
    "source": "t:倍率性能",
-   "target": "t:碳化",
-   "weight": 35
+   "target": "t:水热/溶剂热",
+   "weight": 39
   },
   {
-   "source": "t:多孔碳",
-   "target": "t:水热/溶剂热",
-   "weight": 32
+   "source": "t:杂原子掺杂",
+   "target": "t:活性炭 AC",
+   "weight": 28
   },
   {
    "source": "t:水热/溶剂热",
@@ -3763,18 +3768,18 @@
   },
   {
    "source": "t:杂原子掺杂",
-   "target": "t:活性炭 AC",
-   "weight": 27
-  },
-  {
-   "source": "t:杂原子掺杂",
    "target": "t:水热/溶剂热",
    "weight": 33
   },
   {
-   "source": "t:倍率性能",
+   "source": "t:多孔碳",
    "target": "t:水热/溶剂热",
-   "weight": 39
+   "weight": 32
+  },
+  {
+   "source": "t:倍率性能",
+   "target": "t:泡沫碳",
+   "weight": 7
   },
   {
    "source": "t:功率密度",
@@ -3784,11 +3789,6 @@
   {
    "source": "t:泡沫碳",
    "target": "t:碳纳米管 CNT",
-   "weight": 7
-  },
-  {
-   "source": "t:倍率性能",
-   "target": "t:泡沫碳",
    "weight": 7
   },
   {
@@ -3807,9 +3807,9 @@
    "weight": 40
   },
   {
-   "source": "t:功率密度",
+   "source": "t:能量密度",
    "target": "t:自组装",
-   "weight": 6
+   "weight": 9
   },
   {
    "source": "t:柔性器件",
@@ -3817,24 +3817,9 @@
    "weight": 7
   },
   {
-   "source": "t:能量密度",
-   "target": "t:自组装",
-   "weight": 9
-  },
-  {
    "source": "t:功率密度",
-   "target": "t:可穿戴",
-   "weight": 35
-  },
-  {
-   "source": "t:柔性器件",
-   "target": "t:纤维状器件",
-   "weight": 8
-  },
-  {
-   "source": "t:纤维状器件",
-   "target": "t:能量密度",
-   "weight": 5
+   "target": "t:自组装",
+   "weight": 6
   },
   {
    "source": "t:可穿戴",
@@ -3847,9 +3832,29 @@
    "weight": 12
   },
   {
+   "source": "t:功率密度",
+   "target": "t:可穿戴",
+   "weight": 35
+  },
+  {
+   "source": "t:纤维状器件",
+   "target": "t:能量密度",
+   "weight": 5
+  },
+  {
+   "source": "t:柔性器件",
+   "target": "t:纤维状器件",
+   "weight": 8
+  },
+  {
    "source": "t:碳气凝胶",
    "target": "t:碳纳米管 CNT",
    "weight": 12
+  },
+  {
+   "source": "t:固态电解质",
+   "target": "t:杂原子掺杂",
+   "weight": 18
   },
   {
    "source": "t:功率密度",
@@ -3857,14 +3862,9 @@
    "weight": 36
   },
   {
-   "source": "t:固态电解质",
-   "target": "t:杂原子掺杂",
-   "weight": 17
-  },
-  {
    "source": "t:杂原子掺杂",
    "target": "t:柔性器件",
-   "weight": 30
+   "weight": 31
   },
   {
    "source": "t:倍率性能",
@@ -3887,14 +3887,14 @@
    "weight": 29
   },
   {
-   "source": "t:固态电解质",
-   "target": "t:氧化石墨烯 GO/rGO",
-   "weight": 17
-  },
-  {
    "source": "t:倍率性能",
    "target": "t:固态电解质",
    "weight": 15
+  },
+  {
+   "source": "t:固态电解质",
+   "target": "t:氧化石墨烯 GO/rGO",
+   "weight": 17
   },
   {
    "source": "t:模板法",
@@ -3907,14 +3907,34 @@
    "weight": 64
   },
   {
-   "source": "t:柔性器件",
-   "target": "t:碳化",
-   "weight": 21
-  },
-  {
    "source": "t:石墨烯",
    "target": "t:碳化",
-   "weight": 16
+   "weight": 17
+  },
+  {
+   "source": "t:柔性器件",
+   "target": "t:碳化",
+   "weight": 22
+  },
+  {
+   "source": "t:固态电解质",
+   "target": "t:面电容",
+   "weight": 11
+  },
+  {
+   "source": "t:微型超级电容器 MSC",
+   "target": "t:面电容",
+   "weight": 12
+  },
+  {
+   "source": "t:微型超级电容器 MSC",
+   "target": "t:柔性器件",
+   "weight": 37
+  },
+  {
+   "source": "t:固态电解质",
+   "target": "t:微型超级电容器 MSC",
+   "weight": 18
   },
   {
    "source": "t:可穿戴",
@@ -3928,28 +3948,18 @@
   },
   {
    "source": "t:固态电解质",
-   "target": "t:面电容",
-   "weight": 11
-  },
-  {
-   "source": "t:微型超级电容器 MSC",
-   "target": "t:面电容",
-   "weight": 12
-  },
-  {
-   "source": "t:固态电解质",
-   "target": "t:微型超级电容器 MSC",
-   "weight": 18
-  },
-  {
-   "source": "t:微型超级电容器 MSC",
-   "target": "t:柔性器件",
-   "weight": 37
-  },
-  {
-   "source": "t:固态电解质",
    "target": "t:碳纤维/织物",
    "weight": 34
+  },
+  {
+   "source": "t:固态电解质",
+   "target": "t:水热/溶剂热",
+   "weight": 16
+  },
+  {
+   "source": "t:水热/溶剂热",
+   "target": "t:能量密度",
+   "weight": 87
   },
   {
    "source": "t:水热/溶剂热",
@@ -3957,9 +3967,9 @@
    "weight": 17
   },
   {
-   "source": "t:固态电解质",
+   "source": "t:柔性器件",
    "target": "t:水热/溶剂热",
-   "weight": 16
+   "weight": 24
   },
   {
    "source": "t:功率密度",
@@ -3967,34 +3977,14 @@
    "weight": 61
   },
   {
-   "source": "t:柔性器件",
-   "target": "t:水热/溶剂热",
-   "weight": 24
-  },
-  {
-   "source": "t:水热/溶剂热",
-   "target": "t:能量密度",
-   "weight": 86
-  },
-  {
    "source": "t:水热/溶剂热",
    "target": "t:非对称器件",
-   "weight": 73
+   "weight": 74
   },
   {
    "source": "t:水热/溶剂热",
    "target": "t:碳纳米管 CNT",
-   "weight": 20
-  },
-  {
-   "source": "t:生物质碳",
-   "target": "t:碳纤维/织物",
-   "weight": 7
-  },
-  {
-   "source": "t:模板法",
-   "target": "t:碳纤维/织物",
-   "weight": 10
+   "weight": 21
   },
   {
    "source": "t:碳化",
@@ -4002,24 +3992,9 @@
    "weight": 13
   },
   {
-   "source": "t:功率密度",
-   "target": "t:生物质碳",
-   "weight": 16
-  },
-  {
-   "source": "t:功率密度",
-   "target": "t:模板法",
-   "weight": 20
-  },
-  {
    "source": "t:生物质碳",
    "target": "t:非对称器件",
    "weight": 7
-  },
-  {
-   "source": "t:比电容",
-   "target": "t:生物质碳",
-   "weight": 46
   },
   {
    "source": "t:模板法",
@@ -4027,7 +4002,32 @@
    "weight": 15
   },
   {
+   "source": "t:比电容",
+   "target": "t:生物质碳",
+   "weight": 46
+  },
+  {
+   "source": "t:生物质碳",
+   "target": "t:碳纤维/织物",
+   "weight": 7
+  },
+  {
+   "source": "t:功率密度",
+   "target": "t:生物质碳",
+   "weight": 16
+  },
+  {
    "source": "t:杂原子掺杂",
+   "target": "t:模板法",
+   "weight": 20
+  },
+  {
+   "source": "t:模板法",
+   "target": "t:碳纤维/织物",
+   "weight": 10
+  },
+  {
+   "source": "t:功率密度",
    "target": "t:模板法",
    "weight": 20
   },
@@ -4047,24 +4047,24 @@
    "weight": 7
   },
   {
+   "source": "t:杂原子掺杂",
+   "target": "t:碳气凝胶",
+   "weight": 11
+  },
+  {
    "source": "t:水热/溶剂热",
    "target": "t:碳气凝胶",
    "weight": 5
   },
   {
-   "source": "t:杂原子掺杂",
-   "target": "t:碳气凝胶",
+   "source": "t:MOF 衍生碳",
+   "target": "t:能量密度",
    "weight": 11
   },
   {
    "source": "t:MOF 衍生碳",
    "target": "t:功率密度",
    "weight": 9
-  },
-  {
-   "source": "t:MOF 衍生碳",
-   "target": "t:能量密度",
-   "weight": 11
   },
   {
    "source": "t:可穿戴",
@@ -4077,6 +4077,11 @@
    "weight": 14
   },
   {
+   "source": "t:活性炭 AC",
+   "target": "t:碳气凝胶",
+   "weight": 8
+  },
+  {
    "source": "t:碳气凝胶",
    "target": "t:碳纤维/织物",
    "weight": 11
@@ -4087,9 +4092,9 @@
    "weight": 16
   },
   {
-   "source": "t:活性炭 AC",
-   "target": "t:碳气凝胶",
-   "weight": 8
+   "source": "t:冷冻干燥/冰模板",
+   "target": "t:能量密度",
+   "weight": 11
   },
   {
    "source": "t:冷冻干燥/冰模板",
@@ -4098,23 +4103,18 @@
   },
   {
    "source": "t:冷冻干燥/冰模板",
-   "target": "t:能量密度",
-   "weight": 11
-  },
-  {
-   "source": "t:冷冻干燥/冰模板",
    "target": "t:碳纳米管 CNT",
    "weight": 7
-  },
-  {
-   "source": "t:氧化石墨烯 GO/rGO",
-   "target": "t:面电容",
-   "weight": 5
   },
   {
    "source": "t:石墨烯",
    "target": "t:面电容",
    "weight": 23
+  },
+  {
+   "source": "t:氧化石墨烯 GO/rGO",
+   "target": "t:面电容",
+   "weight": 5
   },
   {
    "source": "t:可穿戴",
@@ -4147,14 +4147,14 @@
    "weight": 13
   },
   {
-   "source": "t:功率密度",
-   "target": "t:碳气凝胶",
-   "weight": 7
-  },
-  {
    "source": "t:碳气凝胶",
    "target": "t:非对称器件",
    "weight": 9
+  },
+  {
+   "source": "t:功率密度",
+   "target": "t:碳气凝胶",
+   "weight": 7
   },
   {
    "source": "t:杂原子掺杂",
@@ -4177,9 +4177,24 @@
    "weight": 13
   },
   {
+   "source": "t:倍率性能",
+   "target": "t:碳气凝胶",
+   "weight": 6
+  },
+  {
    "source": "t:冷冻干燥/冰模板",
    "target": "t:碳气凝胶",
    "weight": 8
+  },
+  {
+   "source": "t:倍率性能",
+   "target": "t:冷冻干燥/冰模板",
+   "weight": 6
+  },
+  {
+   "source": "t:冷冻干燥/冰模板",
+   "target": "t:石墨烯",
+   "weight": 12
   },
   {
    "source": "t:冷冻干燥/冰模板",
@@ -4192,24 +4207,9 @@
    "weight": 6
   },
   {
-   "source": "t:冷冻干燥/冰模板",
-   "target": "t:石墨烯",
-   "weight": 12
-  },
-  {
-   "source": "t:倍率性能",
-   "target": "t:冷冻干燥/冰模板",
-   "weight": 6
-  },
-  {
-   "source": "t:倍率性能",
-   "target": "t:碳气凝胶",
-   "weight": 6
-  },
-  {
    "source": "t:杂原子掺杂",
    "target": "t:碳纳米管 CNT",
-   "weight": 21
+   "weight": 22
   },
   {
    "source": "t:氧化石墨烯 GO/rGO",
@@ -4232,11 +4232,6 @@
    "weight": 10
   },
   {
-   "source": "t:功率密度",
-   "target": "t:微型超级电容器 MSC",
-   "weight": 10
-  },
-  {
    "source": "t:微型超级电容器 MSC",
    "target": "t:非对称器件",
    "weight": 9
@@ -4244,7 +4239,17 @@
   {
    "source": "t:微型超级电容器 MSC",
    "target": "t:石墨烯",
-   "weight": 17
+   "weight": 18
+  },
+  {
+   "source": "t:功率密度",
+   "target": "t:微型超级电容器 MSC",
+   "weight": 10
+  },
+  {
+   "source": "t:可穿戴",
+   "target": "t:面电容",
+   "weight": 19
   },
   {
    "source": "t:碳化",
@@ -4257,9 +4262,9 @@
    "weight": 6
   },
   {
-   "source": "t:可穿戴",
-   "target": "t:面电容",
-   "weight": 19
+   "source": "t:微型超级电容器 MSC",
+   "target": "t:激光加工",
+   "weight": 6
   },
   {
    "source": "t:循环稳定性",
@@ -4267,14 +4272,9 @@
    "weight": 9
   },
   {
-   "source": "t:微型超级电容器 MSC",
-   "target": "t:激光加工",
-   "weight": 6
-  },
-  {
    "source": "t:固态电解质",
    "target": "t:活性炭 AC",
-   "weight": 12
+   "weight": 13
   },
   {
    "source": "t:MOF 衍生碳",
@@ -4294,7 +4294,7 @@
   {
    "source": "t:CVD 生长",
    "target": "t:碳纳米管 CNT",
-   "weight": 5
+   "weight": 6
   },
   {
    "source": "t:可穿戴",
@@ -4392,14 +4392,14 @@
    "weight": 6
   },
   {
-   "source": "t:多孔碳",
-   "target": "t:静电纺丝",
-   "weight": 5
-  },
-  {
    "source": "t:能量密度",
    "target": "t:静电纺丝",
    "weight": 7
+  },
+  {
+   "source": "t:多孔碳",
+   "target": "t:静电纺丝",
+   "weight": 5
   },
   {
    "source": "t:多孔碳",
@@ -4409,17 +4409,17 @@
   {
    "source": "t:比电容",
    "target": "t:碳点",
-   "weight": 7
-  },
-  {
-   "source": "t:杂原子掺杂",
-   "target": "t:静电纺丝",
    "weight": 8
   },
   {
    "source": "t:可穿戴",
    "target": "t:静电纺丝",
    "weight": 6
+  },
+  {
+   "source": "t:杂原子掺杂",
+   "target": "t:静电纺丝",
+   "weight": 8
   },
   {
    "source": "t:水热/溶剂热",
@@ -4447,14 +4447,19 @@
    "weight": 7
   },
   {
-   "source": "t:碳点",
-   "target": "t:能量密度",
+   "source": "t:氧化石墨烯 GO/rGO",
+   "target": "t:碳化",
    "weight": 5
   },
   {
    "source": "t:碳点",
-   "target": "t:非对称器件",
+   "target": "t:能量密度",
    "weight": 6
+  },
+  {
+   "source": "t:碳点",
+   "target": "t:非对称器件",
+   "weight": 7
   },
   {
    "source": "t:水热/溶剂热",
